@@ -1,26 +1,6 @@
 {
-  "category_index": 1,
+  "category_index": 2,
   "seen_urls": [
-    {
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "date": "2026-11-15T22:43:25.246009+00:00"
-    },
-    {
-      "url": "https://openai.com/index/our-new-blog-for-science",
-      "date": "2026-11-15T22:43:25.246009+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3UyTncybUFMZXNPbW5QcFZScEZiT0lmTnJHNXg1czRCdzU3YWZWbmowbjJoTGxxQi1aYzVvVkhUd293YVplZkZSUTZXV1owWFFHVFViT0pBNTR1VFpQZ0h3dkc0VlpJYnZ3QmJQb0NoRy1JeWx3SzdoblhoeDZTR2FoRmtTYTBZ",
-      "date": "2026-11-15T22:43:25.246009+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zN3FGczBKT21zRXluekJtN0ZhbmV0aXd2aTNUUGlxaThPZ3JNRks1azZrM3M3S2U3a0RmRko2SVNUaElOUGdrODBSM1FEVFBLczJRa0h5cFVDbGtuV2dWOVNXTXQ3WUZVaFV3RFV3",
-      "date": "2026-11-15T22:43:25.246009+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUklyRXlyWnVYYW1JWG9zVmIyUHA4Q2pUOWdCOTQwcUFjVG9ZYVc5Ukl6T2M5Ylcwd3dUWktjNml5Z3doUnlodkFUZmJwWm8ybWlld21TY1JlU3hhVTlDQzNQUHc4U1ExUjRQN1NEWFpZc2ZGT1lDN1BiNGFEX29NQWE3UTVRaGVq",
-      "date": "2026-11-15T22:43:25.246009+00:00"
-    },
     {
       "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
       "date": "2026-11-17T01:49:22.755731+00:00"
@@ -276,6 +256,22 @@
     {
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNURUaFVPTHRMUnJHU0JUanMzTWYzNnpSclQyb0tGdEdYdGlBLXFzekwtemZFbTM1R09qWHV2VkQwa3IydFc3dFdSSF9OM1FsVHVmbExWVk1WTUJMbU43TXp0VzVfSTM5QjJTa3p2SnU0MUw0TXk2Rll5VEJxc1djQ0kwckQ5Z3ZoTDBNNU1JWDE2bmc",
       "date": "2026-11-28T23:34:27.511197+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kbTZLNzVvejVTTEdiTkRMQ3U1S0ZJQ2treHpGRjV2SGxBSmNsZEttd1RYOXhaYzRCSFBfUlIzQ1VMcTlrbHItLVZIdDlXTjlTWEN6WWNaeVc4bkJRbUVyM0czanI1S0kzeG9FQ1Vod1ZBUDZmUHlXZWRR",
+      "date": "2026-11-29T23:56:34.962252+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkxkdG9nRkVJeFZncDg5NUNmNXJGVTg0TmIzVXV6REVYc3lySWpPUmdTMkthZ3VBVUlGX1ZacFlfOWhHUzZ5XzM5WnBKV0dZbTg4ZEpWX0czNFVXelVtYVVLcWJ2dENfZnpmVzh3dTUzbU9sUTNxZExOMVZ6bDA0X2YxM2VYcU9yNlV6eFdR",
+      "date": "2026-11-29T23:56:34.962252+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFajVsVHBGejQyRGl4ejdaYi1fMFVXb2h6MHVYd2VBejE4Q1k5N1pvaC1UajVoWFlEYmo4bnRSVFJhMEVaRnRZZFlFOEdocHdPdkxGUHNPM0NmV2NiQUtHZEpHT3ZMeUhyU2NvNzM2cG95Ujk3UVBtWHhIbw",
+      "date": "2026-11-29T23:56:34.962252+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.27425",
+      "date": "2026-11-29T23:56:34.962252+00:00"
     }
   ],
   "word_history": [
@@ -404,6 +400,7 @@
     "Tool Composition（ツール合成）",
     "Extraneous Cognitive Load（外在認知負荷）",
     "RAG (Retrieval-Augmented Generation / 検索拡張生成)",
-    "Attention Mechanism（注意機構）"
+    "Attention Mechanism（注意機構）",
+    "Transfer Learning（転移学習）"
   ]
 }
