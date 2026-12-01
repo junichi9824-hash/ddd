@@ -1,26 +1,6 @@
 {
-  "category_index": 2,
+  "category_index": 3,
   "seen_urls": [
-    {
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "date": "2026-11-17T01:49:22.755731+00:00"
-    },
-    {
-      "url": "https://qwen.ai/blog?id=qwen4-max",
-      "date": "2026-11-17T01:49:22.755731+00:00"
-    },
-    {
-      "url": "https://www.anthropic.com/news/canadian-ai-research",
-      "date": "2026-11-17T01:49:22.755731+00:00"
-    },
-    {
-      "url": "https://openai.com/index/strengthening-online-child-safety",
-      "date": "2026-11-17T01:49:22.755731+00:00"
-    },
-    {
-      "url": "https://openai.com/index/lvmh-media-division-partnership",
-      "date": "2026-11-17T01:49:22.755731+00:00"
-    },
     {
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
       "date": "2026-11-18T00:53:07.191921+00:00"
@@ -272,6 +252,26 @@
     {
       "url": "https://arxiv.org/abs/2611.27425",
       "date": "2026-11-29T23:56:34.962252+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWhFai1ZeDlDZE5RSDRuV1kzNlJCV3UxbVh1VGowS0laMklLNG5qRTZXM0taN3pGdmU2ck1JeEdacGNqdUE2Vi1SLUV0UlZ4OE1ObzdLOE1vbVMwaTduWnB2cTVwRlY3T09xcjU2SThTNkM4dG9fVko5NElWc0tiNzZEenRha3A2RjJvS1h1Q1R0dWhhMWYtRWVubUo0RFRZdkc1SkstM2o3Y1RfZV9OeWJ6SFgxUQ",
+      "date": "2026-12-01T08:29:27.073284+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.35062",
+      "date": "2026-12-01T08:29:27.073284+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.35150",
+      "date": "2026-12-01T08:29:27.073284+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU0wzZGpQWGNvSEEwQkUwVGNXQXFCdHJMdnR4M01RMVhnbjFULU95aEtacHlzMzZVSlFBQ3I2MFV1RkxUM2JoMnB5NzJxTnFwT2ptczNuazJ2SUx3VDZRVUhtNWN3QjVWN083THQwTjlmZ0FKbWhvelV6dTRmSFRYRjZIZHlGNHZRZEt5VHlzM3hUaG9E",
+      "date": "2026-12-01T08:29:27.073284+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.35273",
+      "date": "2026-12-01T08:29:27.073284+00:00"
     }
   ],
   "word_history": [
@@ -401,6 +401,7 @@
     "Extraneous Cognitive Load（外在認知負荷）",
     "RAG (Retrieval-Augmented Generation / 検索拡張生成)",
     "Attention Mechanism（注意機構）",
-    "Transfer Learning（転移学習）"
+    "Transfer Learning（転移学習）",
+    "Oracle-Free Evaluation（オラクルフリー評価）"
   ]
 }
