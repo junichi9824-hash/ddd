@@ -1,26 +1,6 @@
 {
-  "category_index": 3,
+  "category_index": 4,
   "seen_urls": [
-    {
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "date": "2026-11-18T00:53:07.191921+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeXlVdWtHM1RhaUpabTFVNF85X00zVWt0Mi1hRTZ6TFhKY1JDQ3BlcDcweGpEa1NRMzBkZ2JGTklxcjFOcE5LRjdGYkJlZlJMM2NxcDZwWXNFWWUwSEVkX0x1NG85R1NmRllqMWVGZkZyTG8yVzFPelJSLUY5OVJqSmlRU3lSZTdqR2JKQjV6a2FPcVpDemc",
-      "date": "2026-11-18T00:53:07.191921+00:00"
-    },
-    {
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "date": "2026-11-18T00:53:07.191921+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUlZDVGtRcmIxb0c5b0llVEFVUFB2ajVnVmowTjNuMGF2WWlkUXdKdTA3TUlpNldvTzEtVUt3YUY3RUFLRDl2RHJmSk96V3hCZkRBX2QyR2dVcGlsT1UzTHRIX2E5RGJSdmh2b2EtYl9kdktqeDU2clluUFAxbzhZVFFqNWRnekY1ZUx2YXJiNklNWkctNVRsTHllMnNJdWUzbEZkSGRWNmg2d2FPNm5sN1JUbWZSNkJPaHV4WkhBQUgyVzdIRzhPNlZJeDlMbzc4RGN3aGd1VmJRXzNaTkRneGVRT1NWVWYzTzNsRlN3d29aRkJuQi1sMTFpT2NZMXM",
-      "date": "2026-11-18T00:53:07.191921+00:00"
-    },
-    {
-      "url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
-      "date": "2026-11-18T00:53:07.191921+00:00"
-    },
     {
       "url": "https://openai.com/index/research-acceleration-jagged-frontier",
       "date": "2026-11-19T00:11:29.248264+00:00"
@@ -272,6 +252,26 @@
     {
       "url": "https://arxiv.org/abs/2611.35273",
       "date": "2026-12-01T08:29:27.073284+00:00"
+    },
+    {
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "date": "2026-12-02T15:02:03.030757+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMXg0NEVZblc3N2NoSjc2Z3NUNzdHRFU5MXpjMm81VnJob0pwaG5fMjFGZTRpazl5ODRad0RfWnNOYXVSOENhdnMtd0kyX2F5cFNjbDhTbWJGWDBtbi1hTnlaT2p2U2ZickJzam5KSFBMcDNIR0dSVG9sN3JxQkhRUkI1ZDFkd3lXUkNkSlJUUzFpdWszdE00eEhxLVhNNmVnQ3BRVElualk4Sk9oRWpuQmlCeGs4dEJzemV4YVNHUFRHa1hLMlh6TkhkSUVFWU01bVERyWXhWFlLejhLTk9xaFVqcEk4Nnc3Sk90VVdBS09OU2xEV2FNb01rNDA2eF8z0gGGAkFVX3lxTE1xbW5OV0Njb3ppREoxSy1vTzZaUjV3ZXNNeF9maGZyZnE2SWZLS1owaW0yWDFlQlhoRU12eVRSaTZnR0lWNlFaUFdwdnlrMEY1VUNkTU0yWmE1S3lNaFRYM0V6QnV1bGV4eGJMM3MwV2FsWlVral9PSm9wUnAyX0pkU2o3UTJmWnJtNXJRRmg4WnRLajN0QjYtOGlDcTRlZ3p6RU5Xb1VDbUdia0ZvZHBaWXVnTmUwd2I3T2hnbnFJQmNqWEZMUlpFd056TUdKMUxlR2Z5UExoVVpfN3ltX1I3Uk54NUZBTk9uZWo0U3c3aEREQy1ONVRySmMwX084UlN2VmxFb1E",
+      "date": "2026-12-02T15:02:03.030757+00:00"
+    },
+    {
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "date": "2026-12-02T15:02:03.030757+00:00"
+    },
+    {
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "date": "2026-12-02T15:02:03.030757+00:00"
+    },
+    {
+      "url": "https://www.anthropic.com/news/claude-opus-5",
+      "date": "2026-12-02T15:02:03.030757+00:00"
     }
   ],
   "word_history": [
@@ -402,6 +402,7 @@
     "RAG (Retrieval-Augmented Generation / 検索拡張生成)",
     "Attention Mechanism（注意機構）",
     "Transfer Learning（転移学習）",
-    "Oracle-Free Evaluation（オラクルフリー評価）"
+    "Oracle-Free Evaluation（オラクルフリー評価）",
+    "Token Per Second (TPS / トークン毎秒)"
   ]
 }
