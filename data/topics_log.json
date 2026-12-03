@@ -1,26 +1,6 @@
 {
-  "category_index": 4,
+  "category_index": 5,
   "seen_urls": [
-    {
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "date": "2026-11-19T00:11:29.248264+00:00"
-    },
-    {
-      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-      "date": "2026-11-19T00:11:29.248264+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PT2NxZXBuM1dyOENLX2NYeEpxc3VjRVFoU1lhRXZSeldhdzY3MlN4UHV4bEozOTBfb1Q4US1MTmV0UHczRE1aTFUyRHFxMmpKZnRqMURITTl5YS11cDdKUE40Nk5DU29URGU0andUei1TajlJbDdR",
-      "date": "2026-11-19T00:11:29.248264+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.21885",
-      "date": "2026-11-19T00:11:29.248264+00:00"
-    },
-    {
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "date": "2026-11-19T00:11:29.248264+00:00"
-    },
     {
       "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
       "date": "2026-11-20T00:32:36.945524+00:00"
@@ -272,6 +252,26 @@
     {
       "url": "https://www.anthropic.com/news/claude-opus-5",
       "date": "2026-12-02T15:02:03.030757+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5",
+      "date": "2026-12-03T19:27:55.683628+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51OWgtOTRtR1l5S0VWNHozaW5LVjRhaHROelNhTGdOejYxTlF4Y24zYjAwRzVYWkN4TXlMZjJKUUtuUGg0d1VhSHVCaDlGNm5HZVA0SWlLazR2YU5LYjVyZDBZQTNDT3ZjRkh2c3BmNDU?oc=5",
+      "date": "2026-12-03T19:27:55.683628+00:00"
+    },
+    {
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "date": "2026-12-03T19:27:55.683628+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02867",
+      "date": "2026-12-03T19:27:55.683628+00:00"
+    },
+    {
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "date": "2026-12-03T19:27:55.683628+00:00"
     }
   ],
   "word_history": [
@@ -403,6 +403,7 @@
     "Attention Mechanism（注意機構）",
     "Transfer Learning（転移学習）",
     "Oracle-Free Evaluation（オラクルフリー評価）",
-    "Token Per Second (TPS / トークン毎秒)"
+    "Token Per Second (TPS / トークン毎秒)",
+    "State Space Model（状態空間モデル / SSM）"
   ]
 }
