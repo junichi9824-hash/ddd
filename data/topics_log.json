@@ -1,26 +1,6 @@
 {
-  "category_index": 0,
+  "category_index": 1,
   "seen_urls": [
-    {
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "date": "2026-11-22T23:31:05.203751+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObXZScmlJUG1YZDNHWTJpOXN2MEs3dk9hS3ZxOG5GTUNlRW0xNFRRSUNVcndkRlZyOC1WYUgtTTRiczlKSFBTakRRdUFpclhwVTYwYWtGdU0ySWVGRk1QNWlFd3RXNnVPc0tWVXlHOFV2cHVuc1BRblBab0NwQmpoQW9vYmY4UU94RU5tTUdUVmp4QllOMHZn",
-      "date": "2026-11-22T23:31:05.203751+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOFpEbl9nS2VrdFRVYmxrTXlpelFIY2RTcGpiSDB0OWxLSkJNaFBfWHhieFR5M21oaUhJcERENWN0ZTN3Ni00ME1HZEwzUE81MFozQTVrRDY4NU9nbE5rSExiSTh4a2ozcUNsVzZnMmtNdTlTTlhWa2RmcHFXLWVNQm9FWXJtemR0RVQ2RzlkQ3JKTHY1cFZjNVpwWHVnTEhJbF8ydm1B",
-      "date": "2026-11-22T23:31:05.203751+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9RWUlvNnRQVlBrc0N5eFE5RW1zckxUdFFLMUt5S1RwdEtXcW5TaHZVNy1XdGNndG1rZE9BRHd2Rkxrdw",
-      "date": "2026-11-22T23:31:05.203751+00:00"
-    },
-    {
-      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
-      "date": "2026-11-22T23:31:05.203751+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS2g3RTUyekt0X3psZHZVVlpWLW9sSVI4V24tdUg0RlBqYV82QnpSWFp6Y2JtZlEyRTlCWUI4djBEeERtM3hCN19GaDVrQnQzdDk4T1lQcXU4MnJFSVhULVYxbFdWT3FUV21DVVY2TkZVVUNZYzlJSk9ndm5qYUpQU1NNNGQ2TzVlSVJGYXNyckhFWFUtSUNpbzIyUDJaalJUUTFoaldvenRSNGJ2aXE4Q0N3?oc=5",
       "date": "2026-11-24T03:55:55.497109+00:00"
@@ -256,6 +236,26 @@
     {
       "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "date": "2026-12-05T23:58:09.550967+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRU1OcUx3VzdGVVMxeldHb1lsX28tS3F4bEh1ZEp1b1dYNU1xMlBOSWF5Uk1rR0tDdElLTlYwUVFIU2NjdEJKc0tKT0dXX3V2WV9qTWJUQ1pfd1doR25ueUxZV1JiblJSQ2dUdEtBUFNnYVh2dmJCVjRzLWhFWDVFZ3lRN29PUQ?oc=5",
+      "date": "2026-12-07T00:04:34.875755+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSFp1Sms3RENDLXYyRkZYY2VDc1ltYkJmSlpHbDJzLS1RVEtJcl80OFBRMTZmMjNFUXEwc2VsOG14WTA3Z01sWWFvU1BNWGlhU0NZbzFjb1lzUzV6dmVQNXFJZkx6Nkl0ZlpiamRLQVgtSm1Pd3A5S1NfWThFczdwejNFc2VZbC1oVE5V?oc=5",
+      "date": "2026-12-07T00:04:34.875755+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tbGtocDlBV3pCM1hDbmJPT3gyZ2xUUVFvelJNRFFOQkMtS2tnYzNKZ21sWjRTYUt0TnJwbzhmRDVnWm9TbzBZU0FEWUZuc3QxbElQb29WbTZwSERPa1JmYXFLRG84QWZfRHh3cHNRNmVQMGZ6OWc?oc=5",
+      "date": "2026-12-07T00:04:34.875755+00:00"
+    },
+    {
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "date": "2026-12-07T00:04:34.875755+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQVy15algyQVdkeks1UWFkcE1JMUJhMWl3bWZyNHN0SVZaeWFwN09lNVc5VjROSVJ0UUFUUXYxRV9SaUJoT1hsQ3RJRVY4dzlVdEJV?oc=5",
+      "date": "2026-12-07T00:04:34.875755+00:00"
     }
   ],
   "word_history": [
@@ -390,6 +390,7 @@
     "Token Per Second (TPS / トークン毎秒)",
     "State Space Model（状態空間モデル / SSM）",
     "Reward Hacking（報酬ハッキング）",
-    "Context Window（コンテキスト・ウィンドウ）"
+    "Context Window（コンテキスト・ウィンドウ）",
+    "Temperature（温度パラメータ）"
   ]
 }
