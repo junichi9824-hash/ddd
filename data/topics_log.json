@@ -1,26 +1,6 @@
 {
-  "category_index": 1,
+  "category_index": 2,
   "seen_urls": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS2g3RTUyekt0X3psZHZVVlpWLW9sSVI4V24tdUg0RlBqYV82QnpSWFp6Y2JtZlEyRTlCWUI4djBEeERtM3hCN19GaDVrQnQzdDk4T1lQcXU4MnJFSVhULVYxbFdWT3FUV21DVVY2TkZVVUNZYzlJSk9ndm5qYUpQU1NNNGQ2TzVlSVJGYXNyckhFWFUtSUNpbzIyUDJaalJUUTFoaldvenRSNGJ2aXE4Q0N3?oc=5",
-      "date": "2026-11-24T03:55:55.497109+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQdU9uV3Bxc2p2U1RiVG91eGw5bU41LV9sN255aVo1SHJoUkpEWmpvZm1EcFA1NW9nRFNLc0RpRUw1OTBTRzY0b1JveGdDMVRxTC10OUMwY2g2dHpyMG83Y0pyc2pwemRqVEV3QW5yaW95NWdMQWc?oc=5",
-      "date": "2026-11-24T03:55:55.497109+00:00"
-    },
-    {
-      "url": "https://openai.com/index/introducing-shirudo",
-      "date": "2026-11-24T03:55:55.497109+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYlRMc081VXpzbVdJOWlhMEZwaXJZN0tpYWx3ZDkzeVliYnRWakh3d2NERHJOT0VHNXZKTlF0UE04a1Y1X2ZTakFQNEtyWW5vMXF0bzM4eEhZVW81UmRQU2phRHZoUWhWTTNLRUNrRng3Y1lBX3dWUWVaVVZTdDNreExFMjhWNWFOVGl3NFdpa1pobnpyZEl3azFIeV9jR19uN1dEWk1nejZDeEVBSVJqRGhWaFB6ZWZV?oc=5",
-      "date": "2026-11-24T03:55:55.497109+00:00"
-    },
-    {
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "date": "2026-11-24T03:55:55.497109+00:00"
-    },
     {
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "date": "2026-11-25T02:12:47.761539+00:00"
@@ -256,6 +236,26 @@
     {
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQVy15algyQVdkeks1UWFkcE1JMUJhMWl3bWZyNHN0SVZaeWFwN09lNVc5VjROSVJ0UUFUUXYxRV9SaUJoT1hsQ3RJRVY4dzlVdEJV?oc=5",
       "date": "2026-12-07T00:04:34.875755+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLVR5Qk1BczFaQXFIZHVnaEpCMFFHWV80ZHJHUjJXSVdFcDRfYmltZ0Voelo4UDlsa040NTJlSy1hOVhiYjRQN3k0SlVKZFkzU2dVeE9JOElxLURfVTlmZXNoRm9ITzdsM05ZSlFPRGdCT1ZZSDV3eEF2N1duZnRoZklWRkVxckpkM2VFTS10ZzRaalXSAZgBQVVfeXFMTzEwenVuYWRtNTNyeFRmem1XazhyNHFVYTdjaXpLakZ2b2ZGX2x0eWtnMTJGZFplS2ZmbjMtV0xMandwLXJ1enpPOVlhVi1xU3ZmS3lIVjN3bnZRUEVFSFk4WlF1QjNUQ2l1bEs4TGxxT2o2c0JDekJoaUhPTnp4ZXRTX2hRU0ViMGRBcUNLNVZnZVZleUFTNzg?oc=5",
+      "date": "2026-12-08T06:05:42.626921+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNTlJM1JmUDNzX2lSSXUxRFQ4T1RObjRrWm1IbVF3Z1VPM2Zkd3RJb2RoWktYRE1UWTFKUV95SlhfWWtkZFNQa3c3LTl1TFdtWExOWnZtMWFNQ0l3djFBRTB1R0VrX0ZXTl9NSHhEckRTVHB4dXJLNlY3M3ZNQzRHbWxmNDRScjhaenR2a09GZk5pN0NDOFk1UnFHR1VvdFp1VGh2S1lxdGNnVEs3cXVjZ29QcnhnRXpUYmZYZERnOXRpdVdsY250eU9Pbm1KVUc4TjFncHJHT1dkdGthUF9fRklKVmhITjhEVk9V?oc=5",
+      "date": "2026-12-08T06:05:42.626921+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lZ21heERJcU1xS053eGpieENuR1V2UkNPaTB0ckZLMTQzbUcxNkVlX2M1NHpaQUNiZ1ZMRHFYd2hXMkRQVXhKVXoyc0dBWlZvc25WMkp0VUg?oc=5",
+      "date": "2026-12-08T06:05:42.626921+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPamYwRjByYkJrVW5QcE5fTnpveW5SNS1CemtCQ1pSc09MbmxtR29FTkctQmF2dUpkQm5kQTFxdEgyVTZvamtaSzN3WWlTRlBXaDY3c2NIaHZsemQ5cHZJNHBIRWlxQi1IaFVwcnFKYjVyN0ZuRHhRYTVwWjdVc3JvSExfNVhfWW9qV0pjT2VrcTUyM2VVRjQzN2QycXFRa1N3RGtqMl92S2FRMjlsMW12RmVUNGdzSHRxWlB3aGVibmZOWEUydWozc1RrMV90c0E2MXhTbDQ5TXhnMXp2MERBWG9uSGppUUtBcmNJZ2NINXRmOUhucVVXMW9oMWc3eTFQVjU4YVR0ZkZYcEk2OThuTUNuSWc2R1I2Qjltd0RQT2c3bHJfR1hubWpWMmYxcS1idEpVWXNrUFBJLWg1cUE?oc=5",
+      "date": "2026-12-08T06:05:42.626921+00:00"
+    },
+    {
+      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "date": "2026-12-08T06:05:42.626921+00:00"
     }
   ],
   "word_history": [
@@ -391,6 +391,7 @@
     "State Space Model（状態空間モデル / SSM）",
     "Reward Hacking（報酬ハッキング）",
     "Context Window（コンテキスト・ウィンドウ）",
-    "Temperature（温度パラメータ）"
+    "Temperature（温度パラメータ）",
+    "Curriculum Learning（カリキュラム学習）"
   ]
 }
