@@ -1,26 +1,6 @@
 {
-  "category_index": 2,
+  "category_index": 3,
   "seen_urls": [
-    {
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "date": "2026-11-25T02:12:47.761539+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS2g3RTUyekt0X3psZHZVVlpWLW9sSVI4V24tdUg0RlBqYV82QnpSWFp6Y2JtZlEyRTlCWUI4djBEeERtM3hCN19GaDVrQnQzdDk4T1lQcXU4MnJFSVhULVYxbFdWT3FUV25DVVY2TkZVVUNZYzlJSk9ndm5qYUpQU1NNNGQ2TzVlSVJGYXNyckhFWFUtSUNpbzIyUDJaalJUUTFoaldvenRSNGJ2aXE4Q0N3",
-      "date": "2026-11-25T02:12:47.761539+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBULWZwY3RYeVBTWmRWaXNyZWpPMHpReUNWTTdSeVJoanFsWlpzZmhoSFZwRGdSTWhkWEVLamxnZjNKWER3bTF5S1hB",
-      "date": "2026-11-25T02:12:47.761539+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4QTBzSERCNGZfOC12ZzdrVml0MUw0bFhqZnRFZ2xFcGNwLWx0ZnE4U284bDZYbzR6SDk5QlVOVmJzRFd2VnhqOFlDZFFjdGNzWENkSDFNRlRKQjZrZzNibjQ4MVAxN2dLQ0ZaZ3gxVWtmZjA",
-      "date": "2026-11-25T02:12:47.761539+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc25lOXFTRHdqMzdNdzZyX2E3dUIxTXp1QmE1WlRyUTF3MzFSZDBMWndQMHNoeGpUSzJDRklpbk9XLVYxXzdTMnNGVGdQUzRRN3hCU0RSMTJpOFRLeW5vN0ozbWdIYk9tVzVUb3NIN2U0aVhjVjJyX290WlBxeG5uaGFjbnJsTGpVanRIbGlxNDcwWWd3MXlrWVFNekxtMk9RWmxVeXRLLXRnSHBvb3FvZnhSMlM4Ql9EODVmbkFHV01UaHJ5dHJ2bVR6bGVXZw",
-      "date": "2026-11-25T02:12:47.761539+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmanpmbmR5S2VSTkR4OWh4MEVLdXdCb2JFcVJKT0FtbDNyelF2TFZuWWhXWjg2S3Y4c3dfQkdSUmdTb1BneWpna1BGSENFanpRVjNZa2lVb0hldzBYTU5WejNGVDRTUDNjeXl3UEpn",
       "date": "2026-11-26T01:45:02.015683+00:00"
@@ -256,6 +236,26 @@
     {
       "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
       "date": "2026-12-08T06:05:42.626921+00:00"
+    },
+    {
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "date": "2026-12-09T03:34:14.732160+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVEN1aXpjazd3Tl9mRFBXZnlPZDFnTXRwQndZQlNDSlNiM1NjNHJOcS0xUkFDVS1jMzFta3Vuc2VVZlVTbTdpY3djV1pKd081cGxvMzVxeUpPYlR0d1IxNDRsUEdQMUluYUtTQk5lbWNHX3BISk0xWjI0Y0FscFR1d2QxcC0xejc0QnFVMFNVakpyQVgzdl81VmZrT0ZkSU9aeDBKOXpxeWxKVGdjSm0zTzZPRWVMSk1CckppbTdJcFR1WDRDSEpNT2RIVFlLUDlMaGhaV1NwTVdMLVBTSF9nbk8tck9OZ0JsaUR0WXJzdGgzRHN0OVNyblhTUzFXTW9rdjRLN0FWamNldF9XR2lfcGhKWS14WVVlYXRNUXBoTkFwSENSeW96SWhSdFEtU0FlMXVqT2FRY3F1OHo4YW1DYlJLaVg4dWllc1BNeVZ3WFByTU5vV01kSzVCOUNITGg3VHl6MWxMV0lCajJSdzhGVUNrZEVKcGc",
+      "date": "2026-12-09T03:34:14.732160+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWnA1SXdyZlBITEs3WXZvTy1reUp0SDYxUThVd3h6TzhJYmxkd0NUa01QWklMWVliRXBqdDc3QWVqT09tY2t1ZGhsQmw0QVFyWjJYSnNwRmFZRjNKbDlQWVMxNEVRM2U4SmxGTEJUTkFnSHNjZWRza2xqb3lzcFpTM0JFR3JrcmVs",
+      "date": "2026-12-09T03:34:14.732160+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOHJ5V3AyUUNZbHlYV3NyT3k0OERZLXdvZlkzLVBIQTZnRS1UYUZMWVZhM0Z0N2JBY0V3VTd4UGdfR1NMaVFUamNXMThzaktodFAxaklZY0lqZWFqclJ3WkN2WDZrdnl4OVJOTXVzX3RFQXZCelJsaFk0NjliLVZuZ3g2bWRHZnctNDBENzE3QXQzUQ",
+      "date": "2026-12-09T03:34:14.732160+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMU9CQUZFLWYwalJROThQY3hzVkNRdGptYzFueEQxYkZsSG1Xd2lJM0FhWE15cDVaY0Z6RXI5U2I5aEd0M0QwcldfNEhzNzR5VFJwTGI5UXFEbkdWMXFRRDdMWmFXY0xJZk9KWjZCZnZOWG9iTHBxWHl3c1h6SkhlNzR2eHV5RURV0gGOAUFVX3lxTE5uel8ycV9aRlFwQnpJYkVId3ljWUdvZFJzVjNDS2FMb0tHR0dSci1uQUUyLXdpaTc5Qmk4RkxvRFFTNEFwbTZkWXpVSVlzdEtRbzdSNXlEeUZyVFFFS2xTZ3htUzBncndiM3lvNEN1ZW5ZdGhJRzhYdEh0MS1Pc0xlODJ2cUJfSmJ2bE1ZSHc",
+      "date": "2026-12-09T03:34:14.732160+00:00"
     }
   ],
   "word_history": [
@@ -392,6 +392,7 @@
     "Reward Hacking（報酬ハッキング）",
     "Context Window（コンテキスト・ウィンドウ）",
     "Temperature（温度パラメータ）",
-    "Curriculum Learning（カリキュラム学習）"
+    "Curriculum Learning（カリキュラム学習）",
+    "Benchmark Leakage（ベンチマーク漏洩）"
   ]
 }
