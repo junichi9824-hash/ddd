@@ -1,26 +1,6 @@
 {
-  "category_index": 5,
+  "category_index": 6,
   "seen_urls": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnBvSkttSHlvMkQ2bmlGZXllMkJ2WnU4d2tUQ3J3TGl1SEZRWFMxV01HOTJEcTNCRkNqTWE1Q2U0SjJvVFZONmtTZ3UwMENibmdfOUg5TklybEhrenUwMzk0SGZaVDczUVFlc1JRVEFqZ1gyQmt3MUZ6RmxwVmtWMWNfOHNCWk5iMV9HWGgyUFZWZUJEaWgwcmlMOFJTZlhkbXNSblA4bw?oc=5",
-      "date": "2026-11-28T01:19:54.332097+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelFESXVudzdtQ1RxUFNxWlBkNG9DNmp3NnlSVFhLV2xYWnVmV1dZYm4xTUN5VFJWSGVRMG8xZ21ZV05Zcl9UNjRSSElON0NpMkQ2bDhrU3NSd0FiQjFjSVoycDZONmpNc2puWmkzSkhZRDhhRXhLcllDYXhfQ0loMVNUZ0UwQ2JRTDNEOXhXcw?oc=5",
-      "date": "2026-11-28T01:19:54.332097+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MQmVzd18ybWJtdkw4Q3NlR3FaaWhsTUFUd2psTFRoXzhhOFZKZUk5MzRQQmhOSmZIOFVqTmZBeEFaT3hGTHNTZF9fd0V1MzFSclZJWmczMXpHa0haTEpZSGlFUkFqX0tnVjM5eXZkSF94Zkg5T1BUeExVNjJZUQ?oc=5",
-      "date": "2026-11-28T01:19:54.332097+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByNV9ILUpRaVg5X1FDQXVDN0xSU0FuMXlrbVpEbFhRZG81LU40eVVCN0FpLVNTQnZiYXByaVB6T2dDSmpDVWZWU2hOM2xhU3huQy04TlgxOTY1V3l0cXZ4ZzNlZF9zRVhyX2N3dG9MSmQ?oc=5",
-      "date": "2026-11-28T01:19:54.332097+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGdEQ1NSd0Z2OUJrOWNpWHNWT1Vad3gzUGViT1lvQW1SanVmWHA0ZzhVYzRnNFJLOHpWSlE1blZHS3BRaUN5bVRXdW5GajF0eXY3ay10bzkwUktZY3FhSXQ0NUxHOHd1cTZ3MjVTOVFFaHBwMUpTN1dtb2NMS29laThLMVBzNzE0YXNKWGtaNGljcV9Pa1RUcGFDelVpZHVMWXFpSzlLbGxzZTJq?oc=5",
-      "date": "2026-11-28T01:19:54.332097+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3MyLUlMOU1UNWl5YUNQcjFtdlR3SkFHX2VrT2Q4Sko1MTVUZUtjMFhOQVk4RjNRS3U0NFZ4aDZBNjNPZFVjUW9SbEdzazl4SDR1Y0xHNllRdmdJVGlTdkl1LVFma1dzRmFJdVJFTzNsVHZmVWpxbzNKdlNZNDMyM3NQNWR5Z0pOb2xIeUpESnNSZFp0SW1zYUpPc2x0RnA1cG1DVURwY9IBpwFBVV95cUxNbVpnQmMzaHJ2RFhTV2VWTUZITlB4TGhLN2NfcGNnSzFSTk0ycjZGYnpWaDljOVU4b0xoOGZBMXRmZGNyWU13TC1tRmxmZTJvVUd5dVBiczFBam42UXJKaHh5V2EyRUliUEZkTGN1enpmeDRPNHNHTWY4ZHk0eVphSlk2eEtqX3B0Qk9xSE1kdFZHdk5lWnVqYUtrVGNNSkZoUHk5eVdyMA",
       "date": "2026-11-28T23:34:27.511197+00:00"
@@ -256,6 +236,26 @@
     {
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
       "date": "2026-12-11T09:06:12.447362+00:00"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-12T09:21:12.809582+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5",
+      "date": "2026-12-12T09:21:12.809582+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYaG9ZamVaU1RpWDJJMHlEZnpIdW9wdGpNT19seUh3Sl8tc0tOUXY0cUxwNW1oRXAwdU1NNmxVRmtGRW9hbWVNR0tDdEkwOTYtcG1KTEdXQXFMNGp3VnpSOTRob29XUzlFUmpMSVlFVnZuUQ?oc=5",
+      "date": "2026-12-12T09:21:12.809582+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEF2aVNjQ3NDa0hTdTFUOURhVnAzd18zYlBtUE5jUTNYTnRZcTVueEE2T3pQbXNZUUV2bEFYZXNSUGxvTnBGcDFPNXpnbldsOWg0ZE9CVTlPZEtkaHRCU25mVWRpSDdGdzVNaWpHMHFMa29FTzRFOUFpRUVBVVBqTXpldFJEcnE5cFhj?oc=5",
+      "date": "2026-12-12T09:21:12.809582+00:00"
+    },
+    {
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "date": "2026-12-12T09:21:12.809582+00:00"
     }
   ],
   "word_history": [
@@ -395,6 +395,7 @@
     "Curriculum Learning（カリキュラム学習）",
     "Benchmark Leakage（ベンチマーク漏洩）",
     "KV Cache（キャッシュ）/ Key-Value Cache",
-    "Agent Harness（エージェント・ハーネス）"
+    "Agent Harness（エージェント・ハーネス）",
+    "Value Alignment（価値のアライメント）"
   ]
 }
