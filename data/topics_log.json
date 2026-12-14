@@ -1,22 +1,6 @@
 {
-  "category_index": 0,
+  "category_index": 1,
   "seen_urls": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kbTZLNzVvejVTTEdiTkRMQ3U1S0ZJQ2treHpGRjV2SGxBSmNsZEttd1RYOXhaYzRCSFBfUlIzQ1VMcTlrbHItLVZIdDlXTjlTWEN6WWNaeVc4bkJRbUVyM0czanI1S0kzeG9FQ1Vod1ZBUDZmUHlXZWRR",
-      "date": "2026-11-29T23:56:34.962252+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkxkdG9nRkVJeFZncDg5NUNmNXJGVTg0TmIzVXV6REVYc3lySWpPUmdTMkthZ3VBVUlGX1ZacFlfOWhHUzZ5XzM5WnBKV0dZbTg4ZEpWX0czNFVXelVtYVVLcWJ2dENfZnpmVzh3dTUzbU9sUTNxZExOMVZ6bDA0X2YxM2VYcU9yNlV6eFdR",
-      "date": "2026-11-29T23:56:34.962252+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFajVsVHBGejQyRGl4ejdaYi1fMFVXb2h6MHVYd2VBejE4Q1k5N1pvaC1UajVoWFlEYmo4bnRSVFJhMEVaRnRZZFlFOEdocHdPdkxGUHNPM0NmV2NiQUtHZEpHT3ZMeUhyU2NvNzM2cG95Ujk3UVBtWHhIbw",
-      "date": "2026-11-29T23:56:34.962252+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.27425",
-      "date": "2026-11-29T23:56:34.962252+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWhFai1ZeDlDZE5RSDRuV1kzNlJCV3UxbVh1VGowS0laMklLNG5qRTZXM0taN3pGdmU2ck1JeEdacGNqdUE2Vi1SLUV0UlZ4OE1ObzdLOE1vbVMwaTduWnB2cTVwRlY3T09xcjU2SThTNkM4dG9fVko5NElWc0tiNzZEenRha3A2RjJvS1h1Q1R0dWhhMWYtRWVubUo0RFRZdkc1SkstM2o3Y1RfZV9OeWJ6SFgxUQ",
       "date": "2026-12-01T08:29:27.073284+00:00"
@@ -256,6 +240,26 @@
     {
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU1IxSndiNFk3ZTNFSEA1UmtIT05JeWl4Y1NGelBUbUdSNTkxNG8wZ09tWk5WNlUxRkltd094dWRXTEJDdUNLSDJJT2cxekJSRXR2YmFyS2paTzJHS2dKNGprNlRFOUJzdlpjanhXTjNndVhOUk03WXJ3UERlbEt3YXdiSFJjUFhYOEhpZ05PNnZtWmxGU1hRbDJBb0pzOG1LSk5ISFFGUklZZmZXV0paaXdoY3ljN1RzX0k1OEJKZUpmVlJ4ekJIV1JqSHVydEFYQVlISVN3",
       "date": "2026-12-13T07:28:19.625437+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wOC0yckJWeXVvTzl4bjU0TDhsRUpKcHVMb0JPdk0yVS1NVE5nb3VxYmZsN2cxZlcyWDEwWC1YRldHOXNsMDg4TFh6cDVRUFpneU9zTGd0cmQwZUVHNmFFNWxqVHJRWFJOTGkyUmtOdVp0WmhxR0E",
+      "date": "2026-12-14T07:40:06.610346+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17405",
+      "date": "2026-12-14T07:40:06.610346+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17398",
+      "date": "2026-12-14T07:40:06.610346+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17422",
+      "date": "2026-12-14T07:40:06.610346+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17463",
+      "date": "2026-12-14T07:40:06.610346+00:00"
     }
   ],
   "word_history": [
@@ -397,6 +401,7 @@
     "KV Cache（キャッシュ）/ Key-Value Cache",
     "Agent Harness（エージェント・ハーネス）",
     "Value Alignment（価値のアライメント）",
-    "In-Context Learning（文脈内学習）"
+    "In-Context Learning（文脈内学習）",
+    "LoRA (Low-Rank Adaptation / ロー・ランク・アダプテーション)"
   ]
 }
