@@ -1,26 +1,6 @@
 {
-  "category_index": 1,
+  "category_index": 2,
   "seen_urls": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWhFai1ZeDlDZE5RSDRuV1kzNlJCV3UxbVh1VGowS0laMklLNG5qRTZXM0taN3pGdmU2ck1JeEdacGNqdUE2Vi1SLUV0UlZ4OE1ObzdLOE1vbVMwaTduWnB2cTVwRlY3T09xcjU2SThTNkM4dG9fVko5NElWc0tiNzZEenRha3A2RjJvS1h1Q1R0dWhhMWYtRWVubUo0RFRZdkc1SkstM2o3Y1RfZV9OeWJ6SFgxUQ",
-      "date": "2026-12-01T08:29:27.073284+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.35062",
-      "date": "2026-12-01T08:29:27.073284+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.35150",
-      "date": "2026-12-01T08:29:27.073284+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU0wzZGpQWGNvSEEwQkUwVGNXQXFCdHJMdnR4M01RMVhnbjFULU95aEtacHlzMzZVSlFBQ3I2MFV1RkxUM2JoMnB5NzJxTnFwT2ptczNuazJ2SUx3VDZRVUhtNWN3QjVWN083THQwTjlmZ0FKbWhvelV6dTRmSFRYRjZIZHlGNHZRZEt5VHlzM3hUaG9E",
-      "date": "2026-12-01T08:29:27.073284+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.35273",
-      "date": "2026-12-01T08:29:27.073284+00:00"
-    },
     {
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "date": "2026-12-02T15:02:03.030757+00:00"
@@ -260,6 +240,26 @@
     {
       "url": "https://arxiv.org/abs/2612.17463",
       "date": "2026-12-14T07:40:06.610346+00:00"
+    },
+    {
+      "url": "https://openai.com/index/meet-skydive",
+      "date": "2026-12-15T13:50:02.834614+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOaExfdWFFQllYaWpnNFc2a2lKekZ1RVNULUlSRXVTSHUwRUlzS3ZDeGZjRjA5M1FsQ0pRZkJTcWFELUtTSVVkMHhGM2pTSmR6b21NbUhNcHl1UVotWUg2Y3RtcW1HcGtONzF0c2VuWVZNVGlhTlNoQl9TMENNYjZCMGJXMU5JcUdjNUNOZ0tqaWdPT3ZoY1phWEdJYy15MF9wcm5ZOGJaZldQb0RKS29mdG1pM25aSXBuNXhpcVpmVU0zTE1Vci1FdG5jRUE0WHVtSWgwdmEtRERYNzItQTZma0hMdDE4T0tkUVp3S3dEenNQX0g2NDBiYVBMNXVDTmhDUThjRmU3YWVyTW8tNVhCN3htNmhCamhJdUF1Vm5UMFROYnEtUWJQS01QVXBsaUxTTUszdktOTWpBaF9fS1I0aV9VZXpHR3l5NFBkWTMzbWxYWFQ1SEhuZEZ4VEN4VkVJSW5uNS1MWmJQMWFBTXc",
+      "date": "2026-12-15T13:50:02.834614+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19200",
+      "date": "2026-12-15T13:50:02.834614+00:00"
+    },
+    {
+      "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
+      "date": "2026-12-15T13:50:02.834614+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19275",
+      "date": "2026-12-15T13:50:02.834614+00:00"
     }
   ],
   "word_history": [
@@ -402,6 +402,7 @@
     "Agent Harness（エージェント・ハーネス）",
     "Value Alignment（価値のアライメント）",
     "In-Context Learning（文脈内学習）",
-    "LoRA (Low-Rank Adaptation / ロー・ランク・アダプテーション)"
+    "LoRA (Low-Rank Adaptation / ロー・ランク・アダプテーション)",
+    "Policy Gradient（ポリシー勾配法）"
   ]
 }
