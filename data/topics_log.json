@@ -1,5 +1,5 @@
 {
-  "category_index": 2,
+  "category_index": 3,
   "seen_urls": [
     {
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
@@ -260,6 +260,26 @@
     {
       "url": "https://arxiv.org/abs/2612.19275",
       "date": "2026-12-15T13:50:02.834614+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNS0toanNBZnJ3WkdyRGNGdEFtcy1GUGVzaUUyVFhFVDBIZ0dyTnJDbFg1SUMzc1FxS3I2dWhmdW1mMXROZktROHBxQnJrVzJWTXJDendBeXRFMXBydDNVUEtkcnpzZnZ3TUpwdTZFVDdxaVU5dGViVXpxa3VwcnRONUVNSUJsYzJTZ1cwWi0tSWJacnJ1eG1Db3JMV3pNdGdKbmVRc1Nxall0TXBKajFlY2NpYlhoMV81c1lsX2g1U1g1VjVVcVA2cnJvRy1EM2ZaZ2E0LUFlT2w0ajFZWEVEemZNSFZfTzQ1d2p3WXpBdktWUjFBTFHSAfsBQVVfeXFMT1g5cXIwT19YaUV1Z3VxZ3ZaUU1nUzZRRGZkZG1ZRG93MU5TelA3RzRlbzlOVkFsUEo5amE4Uk1YMnRPVFdxWVRwTnZTaktJempBSVNDVjZhY2ZualpTY1lIQUsxZUNabjhkdkNJMWdfTFM5cDRyOUprcWpUTVgzcUVSbldaSDBfQ01rY1BGTTJBSXFGaVBPMDY5WjdmaDN3a09kMmZ2Y0VyY0t3TVE0TE5SOXpza25vc0xyNkxxeUFyM2stS2RQUVlUeUx6VEZLdnVfdTRtX0x6bmZfNUs4Yk5GRkRHa211Z1Nta0hTX0Q5NEh5aThhcER6a1U?oc=5",
+      "date": "2026-12-16T08:27:54.120749+00:00"
+    },
+    {
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "date": "2026-12-16T08:27:54.120749+00:00"
+    },
+    {
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "date": "2026-12-16T08:27:54.120749+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONkVqdDRDbmxJUTIzbVdpcDhlQXY5Ul9GMVQ3QXdydTdVXzZZMDYwUlFHblhNRS1mNjV6VmxocFB2ZWJQRVFkSzUwTDdwSFFGRE1PbDI5bkR6NUpMUlZFdVUxTnN5dDE2S3hFN0JneUM3ZFpGU1BVazNrQWtEd1o0NUQwMDNRWUxOZk1IV3ZlQWRJd3FuUUtPWTdhci05aTBMNjAycDlB?oc=5",
+      "date": "2026-12-16T08:27:54.120749+00:00"
+    },
+    {
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "date": "2026-12-16T08:27:54.120749+00:00"
     }
   ],
   "word_history": [
@@ -403,6 +423,7 @@
     "Value Alignment（価値のアライメント）",
     "In-Context Learning（文脈内学習）",
     "LoRA (Low-Rank Adaptation / ロー・ランク・アダプテーション)",
-    "Policy Gradient（ポリシー勾配法）"
+    "Policy Gradient（ポリシー勾配法）",
+    "Loss Landscape（損失地形）"
   ]
 }
