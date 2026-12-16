@@ -1,26 +1,6 @@
 {
-  "category_index": 3,
+  "category_index": 4,
   "seen_urls": [
-    {
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "date": "2026-12-02T15:02:03.030757+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMXg0NEVZblc3N2NoSjc2Z3NUNzdHRFU5MXpjMm81VnJob0pwaG5fMjFGZTRpazl5ODRad0RfWnNOYXVSOENhdnMtd0kyX2F5cFNjbDhTbWJGWDBtbi1hTnlaT2p2U2ZickJzam5KSFBMcDNIR0dSVG9sN3JxQkhRUkI1ZDFkd3lXUkNkSlJUUzFpdWszdE00eEhxLVhNNmVnQ3BRVElualk4Sk9oRWpuQmlCeGs4dEJzemV4YVNHUFRHa1hLMlh6TkhkSUVFWU01bVERyWXhWFlLejhLTk9xaFVqcEk4Nnc3Sk90VVdBS09OU2xEV2FNb01rNDA2eF8z0gGGAkFVX3lxTE1xbW5OV0Njb3ppREoxSy1vTzZaUjV3ZXNNeF9maGZyZnE2SWZLS1owaW0yWDFlQlhoRU12eVRSaTZnR0lWNlFaUFdwdnlrMEY1VUNkTU0yWmE1S3lNaFRYM0V6QnV1bGV4eGJMM3MwV2FsWlVral9PSm9wUnAyX0pkU2o3UTJmWnJtNXJRRmg4WnRLajN0QjYtOGlDcTRlZ3p6RU5Xb1VDbUdia0ZvZHBaWXVnTmUwd2I3T2hnbnFJQmNqWEZMUlpFd056TUdKMUxlR2Z5UExoVVpfN3ltX1I3Uk54NUZBTk9uZWo0U3c3aEREQy1ONVRySmMwX084UlN2VmxFb1E",
-      "date": "2026-12-02T15:02:03.030757+00:00"
-    },
-    {
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "date": "2026-12-02T15:02:03.030757+00:00"
-    },
-    {
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "date": "2026-12-02T15:02:03.030757+00:00"
-    },
-    {
-      "url": "https://www.anthropic.com/news/claude-opus-5",
-      "date": "2026-12-02T15:02:03.030757+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5",
       "date": "2026-12-03T19:27:55.683628+00:00"
@@ -280,6 +260,26 @@
     {
       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "date": "2026-12-16T08:27:54.120749+00:00"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "date": "2026-12-16T23:56:35.416560+00:00"
+    },
+    {
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "date": "2026-12-16T23:56:35.416560+00:00"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "date": "2026-12-16T23:56:35.416560+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50QTVhV1NiLUxFWloweUdKU3YzU0FRWnFoLXctNWIwOUZGYzZWbF9sS2JNWTVabnVGaGd5bmFWb3l6bU1lSWdVUkxNMUo4Vy05YXctbUlhYlBIc3JSRnhpSTRBMXVWZlRhM1F4ZTFzWXQwTkdqdlE",
+      "date": "2026-12-16T23:56:35.416560+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22981",
+      "date": "2026-12-16T23:56:35.416560+00:00"
     }
   ],
   "word_history": [
@@ -424,6 +424,7 @@
     "In-Context Learning（文脈内学習）",
     "LoRA (Low-Rank Adaptation / ロー・ランク・アダプテーション)",
     "Policy Gradient（ポリシー勾配法）",
-    "Loss Landscape（損失地形）"
+    "Loss Landscape（損失地形）",
+    "Inference-Time Scaling（推論時スケーリング）"
   ]
 }
