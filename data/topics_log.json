@@ -1,26 +1,6 @@
 {
-  "category_index": 4,
+  "category_index": 5,
   "seen_urls": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5",
-      "date": "2026-12-03T19:27:55.683628+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51OWgtOTRtR1l5S0VWNHozaW5LVjRhaHROelNhTGdOejYxTlF4Y24zYjAwRzVYWkN4TXlMZjJKUUtuUGg0d1VhSHVCaDlGNm5HZVA0SWlLazR2YU5LYjVyZDBZQTNDT3ZjRkh2c3BmNDU?oc=5",
-      "date": "2026-12-03T19:27:55.683628+00:00"
-    },
-    {
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "date": "2026-12-03T19:27:55.683628+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.02867",
-      "date": "2026-12-03T19:27:55.683628+00:00"
-    },
-    {
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "date": "2026-12-03T19:27:55.683628+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWWVBRFNpRFVoMmdtb05UQ3BPUlE4ek44M2ZPc3Q3NlNYeGh5Rkg1UjRYakcyWm1PMXFuUU14ZDBtRWl1RzY0OFNwSHlWTTRocmlsM08zbWVpV2dWZlVzMnVYUU1haGtRQ052ZDhoT1ZOZ1duN0VXVWZoS2ZpUDFKeUJVTmVUQjh2QzR3QngtSDlxVmd1ejQyS3MyN3lyZVU",
       "date": "2026-12-05T00:50:37.365809+00:00"
@@ -280,6 +260,26 @@
     {
       "url": "https://arxiv.org/abs/2612.22981",
       "date": "2026-12-16T23:56:35.416560+00:00"
+    },
+    {
+      "url": "https://openai.com/index/global-post-election-report",
+      "date": "2026-12-17T21:57:41.825240+00:00"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-5/",
+      "date": "2026-12-17T21:57:41.825240+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbjBCeXdDbXpQaGI1TWtkQlRFaU1VMjJ5Z3NzUU0wNXJpajVTQTBUcncxMS11SWVfSzJyaG1ZY1RQMG9wSEpxSDBtMGhiUmJuTzJMVnVwSkpzRHhjWl82WWJtZE1ta1hEZnY4MFBFRmY2bkp4RTlsWmtpZnJTYUNMWlNnNFNOMW5zNkNqNXh1WW1XOVBqN2ZJcUNYVzNhUURMeU93LWIxQ05mNkdGSllR",
+      "date": "2026-12-17T21:57:41.825240+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25716",
+      "date": "2026-12-17T21:57:41.825240+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.26159",
+      "date": "2026-12-17T21:57:41.825240+00:00"
     }
   ],
   "word_history": [
@@ -425,6 +425,7 @@
     "LoRA (Low-Rank Adaptation / ロー・ランク・アダプテーション)",
     "Policy Gradient（ポリシー勾配法）",
     "Loss Landscape（損失地形）",
-    "Inference-Time Scaling（推論時スケーリング）"
+    "Inference-Time Scaling（推論時スケーリング）",
+    "Speculative Decoding（推論時予測復号）"
   ]
 }
