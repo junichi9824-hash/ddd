@@ -1,26 +1,6 @@
 {
-  "category_index": 5,
+  "category_index": 6,
   "seen_urls": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWWVBRFNpRFVoMmdtb05UQ3BPUlE4ek44M2ZPc3Q3NlNYeGh5Rkg1UjRYakcyWm1PMXFuUU14ZDBtRWl1RzY0OFNwSHlWTTRocmlsM08zbWVpV2dWZlVzMnVYUU1haGtRQ052ZDhoT1ZOZ1duN0VXVWZoS2ZpUDFKeUJVTmVUQjh2QzR3QngtSDlxVmd1ejQyS3MyN3lyZVU",
-      "date": "2026-12-05T00:50:37.365809+00:00"
-    },
-    {
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "date": "2026-12-05T00:50:37.365809+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnpNN1BSaURjdEU0ZzJGbWUyemE2dDQySVRiZzdZMFdtWUF5Ny02TGNXRUpXbXZuenJTODFwVFdDbExLTGs5VWxzaGNnMDQtWnJpMzNIVWJsS1RmWjhwYzM1TVptWGxxY2ZpYUVSX1QxSkJFOFpuRVZTOTVQNU1zWVZ3SDdBbDZkUmg2UDRWbDNRUDJCVDlWWTlWaWtNbFJwaElxOHhBVVZXQnAxdHdxTk9XYw",
-      "date": "2026-12-05T00:50:37.365809+00:00"
-    },
-    {
-      "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
-      "date": "2026-12-05T00:50:37.365809+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaDU5TG44MEZSb1JWQUoxby04SndDRmJ2WVVpZVlQMFlkTHZWTjJIVnNBUmFxUHBoYVpkd3cwRlhGRDdHM0hZcG1SX2xlSXVQZHF4ajQxWG5abWdNU2JHOGZVR01ZT2lSQTJZaXo4bkMwUG1vd0FpVl91dTMyYURTeFlSRFc2R0FTSEJmUkVFMHJsLUpRRVhJMVcyUDFwZnhsaHpHcEExMVlzUWowVVRZ",
-      "date": "2026-12-05T00:50:37.365809+00:00"
-    },
     {
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "date": "2026-12-05T23:58:09.550967+00:00"
@@ -280,6 +260,26 @@
     {
       "url": "https://arxiv.org/abs/2612.26159",
       "date": "2026-12-17T21:57:41.825240+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1YzeUJXd01jOFVNd1F6SXRsSVJ2NHFVNVM0UHFTcUxfa2FSZzRyQWMzZDVjYjdCN0RORVdfcHg3ckF4aG1vMlNsd3ZzcjVkZGpxcWs5ZDMtSVhmLTBSQk9JTURCVHlpWGRMMG8xQmFFV0NuMXRuQ3Z1X2NwUzNLWktXUUlkQWpKdjJPakdJTERyOXNET0Vlc3lqZk9ZRWlqV19hX2xVbGw0bjUzT1hVbllxTHF3cTNKa0VqUVNWMWxDWlE5YllCY2VUSHFFT01WOVRjTEo2cmRmRldsWnJxVUFiN3ZTS0lCRDhjQ3paRzZtUdIB9wFBVV95cUxOamdDdDZkVFF0d0xWZlFCNXVrdmh0RzJWZlR4ZFFWaVpRV05fSE5xcHJwZXNqMF9PZVpOTFItcnNIaS1USWJLMDllVGJaMXowOFhxeGlxMHJkak55RENVRnRYT1pubHVITkJoZnlQTnJUYkVOYk8zeTBYSkpmaWMySlp2b09rZGgzenpnT3lVZmtLNFV3X3lhU3dFNFE0YkdkZGZJVVlXWGZwemtkVG9PRm9EQzB4M0F6Y1ZPSG1kNXFLdjVzaW1aNXdGUXZ1TW5xa0hXc2V3ZW9uRjNvakZzb1l5aFNPeWhkTG9hb0htekFJZUJqU2NR?oc=5",
+      "date": "2026-12-19T21:08:48.937285+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVE42ODFXeWZkU1FyZmFaeG5mdTR6QnpjejFIZVFhVkRobHNoQjMydEVWRk0tQVhzTTd",
+      "date": "2026-12-19T21:08:48.937285+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUcUxiVlhqSDZiRFUxb3RGdmdYajdFMUxrYjJ0QWg5b0RLWlQ4SDY4V1dXeVZFVndVNnVYdjJNemxWWGxZalFRSUpNN1VHWWUybVptZmwyQUEtTUk5QTJiVFRVbDM?oc=5",
+      "date": "2026-12-19T21:08:48.937285+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdmJLNi1lUUN4ZGVEQUdWQnluQWJGeXhZcGloY2lsU1VjUnpUcGpIU0NQWHNUY0U5SldoZ1NoVTdtb1hxSW1ZTWoybE5jVDhpZ0ZPeTVyd3pYb2Z3UmRueXBGOVR1RU9aX2xPSGtDUVpSbnVqbXA2OVc5RWlIREZRZXVCUFFhTFRqREE4VVlGQ2lUektvZ2ZKWEV6bFJFMkpX?oc=5",
+      "date": "2026-12-19T21:08:48.937285+00:00"
+    },
+    {
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "date": "2026-12-19T21:08:48.937285+00:00"
     }
   ],
   "word_history": [
@@ -426,6 +426,7 @@
     "Policy Gradient（ポリシー勾配法）",
     "Loss Landscape（損失地形）",
     "Inference-Time Scaling（推論時スケーリング）",
-    "Speculative Decoding（推論時予測復号）"
+    "Speculative Decoding（推論時予測復号）",
+    "Adversarial Robustness（敵対的ロバストネス）"
   ]
 }
