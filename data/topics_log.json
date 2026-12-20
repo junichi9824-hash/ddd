@@ -1,26 +1,6 @@
 {
-  "category_index": 6,
+  "category_index": 0,
   "seen_urls": [
-    {
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "date": "2026-12-05T23:58:09.550967+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSWI5cllJbmtULWg0dUxNQzdFTENTOUJja0tmUlIx",
-      "date": "2026-12-05T23:58:09.550967+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidkFBVV95cUxPdnBSUGZOSEdlMHF0blBXVG1VRHhjNklYb2VnVjZ3",
-      "date": "2026-12-05T23:58:09.550967+00:00"
-    },
-    {
-      "url": "https://mistral.ai/products/vibe/",
-      "date": "2026-12-05T23:58:09.550967+00:00"
-    },
-    {
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "date": "2026-12-05T23:58:09.550967+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRU1OcUx3VzdGVVMxeldHb1lsX28tS3F4bEh1ZEp1b1dYNU1xMlBOSWF5Uk1rR0tDdElLTlYwUVFIU2NjdEJKc0tKT0dXX3V2WV9qTWJUQ1pfd1doR25ueUxZV1JiblJSQ2dUdEtBUFNnYVh2dmJCVjRzLWhFWDVFZ3lRN29PUQ?oc=5",
       "date": "2026-12-07T00:04:34.875755+00:00"
@@ -280,6 +260,26 @@
     {
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "date": "2026-12-19T21:08:48.937285+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUnJEQ19NVDZNVy1rSWF5Wi1xSUhVN0tORDlQVWtWYUR5dVhPaEQ0RjhCSTRET1phM3BybjZPTDh0dnRKelU3SnlMU1JPb0JkQTFwR2hHZnhka3B3LVNWMmlRZ2dTbnVqQ3FESnMtTjdKWW1fSjRCb3BwTFl6bXpYRGZWeFVFVE1lQ1pYaFIzRlh0ODRUT3ZETTNIWUVkTG8xZ3NmNU5CaXpEZ0dSYXhQaDhJUXBYOEpRaUp4ZzNEa0w2YldtUy1GbGc2QWRfdw?oc=5",
+      "date": "2026-12-20T21:25:11.849857+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLWZoS3IyY3poa2VBcmhQRWRiMHNaZFI0by0yTUpKWktNRURJeWZSNVdrQjhLZWxMWWtYVG1RSWg0TTdGTGZfaUR1Ulk5dGdKNVlfRkpteWdNRXV5WXlGcTF3MnN4UkFkdTFuQjRCMmRVX3hkVUFRTTB6bFJtVVpRYmhlTlFWUXhRWGRPTTFpQ0xvRzcwUmVqZDVLczREbGphcTRlVmRvRXlVOGdOUGpCblM0ekp3bExuZnYtX0ozMA?oc=5",
+      "date": "2026-12-20T21:25:11.849857+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSi0zUnFYV2VOakJzM3FLOEZpNFdDY0ZEeFIyYm1JMWpTUHZhd2lYUkE4cDg1UVRPLUFRUjJzaFNMa29WcVVkd0pGSzkxZmNmOGcwSkVrekhXVW5nbnc4RFd6elh6TDU1U2w4VlhtZ3ZmOC1jVHpFRTRROGpNZzFQdU9jYTNURm5wOFpLLWZiTkVfSDd4MDkycmUtUQ?oc=5",
+      "date": "2026-12-20T21:25:11.849857+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYWVhYXBWdVA2cTRvV05icHg2SDBsSkRsckVrUHFpeG5uT2luZUJ3WWpaNG5MeURCQ2xzS3lnMHptd1hlTXdDZWlfYnpBbEFEd3dzaGg4aFpqTmRqZmUtSThOdmhFenMwaGliMThsT1NQY1M2SmZvamVjb1FiUFE2VXhxd0lfcHFzaDJmUWI4dkp1eXRJVDYzMWpxNXFoVzNZLUpkUHBYTVc?oc=5",
+      "date": "2026-12-20T21:25:11.849857+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tb095OTdVc1BUZkV6eVBVcjZUOUpyd09DZTJwdzhnTnZwdDFibVRHUk1mVUl1bEJ0QUppeWlTUnp6bzZ3Y1A1R2I4dzNpRXQyX2ticS16S3FLQ2FRWGJfSVppbjlnWDlvMWI4enRpekE5cl81Y2ZqMA?oc=5",
+      "date": "2026-12-20T21:25:11.849857+00:00"
     }
   ],
   "word_history": [
@@ -427,6 +427,7 @@
     "Loss Landscape（損失地形）",
     "Inference-Time Scaling（推論時スケーリング）",
     "Speculative Decoding（推論時予測復号）",
-    "Adversarial Robustness（敵対的ロバストネス）"
+    "Adversarial Robustness（敵対的ロバストネス）",
+    "Quantization（量子化）"
   ]
 }
