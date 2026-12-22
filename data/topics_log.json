@@ -1,26 +1,6 @@
 {
-  "category_index": 0,
+  "category_index": 1,
   "seen_urls": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRU1OcUx3VzdGVVMxeldHb1lsX28tS3F4bEh1ZEp1b1dYNU1xMlBOSWF5Uk1rR0tDdElLTlYwUVFIU2NjdEJKc0tKT0dXX3V2WV9qTWJUQ1pfd1doR25ueUxZV1JiblJSQ2dUdEtBUFNnYVh2dmJCVjRzLWhFWDVFZ3lRN29PUQ?oc=5",
-      "date": "2026-12-07T00:04:34.875755+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSFp1Sms3RENDLXYyRkZYY2VDc1ltYkJmSlpHbDJzLS1RVEtJcl80OFBRMTZmMjNFUXEwc2VsOG14WTA3Z01sWWFvU1BNWGlhU0NZbzFjb1lzUzV6dmVQNXFJZkx6Nkl0ZlpiamRLQVgtSm1Pd3A5S1NfWThFczdwejNFc2VZbC1oVE5V?oc=5",
-      "date": "2026-12-07T00:04:34.875755+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tbGtocDlBV3pCM1hDbmJPT3gyZ2xUUVFvelJNRFFOQkMtS2tnYzNKZ21sWjRTYUt0TnJwbzhmRDVnWm9TbzBZU0FEWUZuc3QxbElQb29WbTZwSERPa1JmYXFLRG84QWZfRHh3cHNRNmVQMGZ6OWc?oc=5",
-      "date": "2026-12-07T00:04:34.875755+00:00"
-    },
-    {
-      "url": "https://www.anthropic.com/news/ipo-close",
-      "date": "2026-12-07T00:04:34.875755+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQVy15algyQVdkeks1UWFkcE1JMUJhMWl3bWZyNHN0SVZaeWFwN09lNVc5VjROSVJ0UUFUUXYxRV9SaUJoT1hsQ3RJRVY4dzlVdEJV?oc=5",
-      "date": "2026-12-07T00:04:34.875755+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLVR5Qk1BczFaQXFIZHVnaEpCMFFHWV80ZHJHUjJXSVdFcDRfYmltZ0Voelo4UDlsa040NTJlSy1hOVhiYjRQN3k0SlVKZFkzU2dVeE9JOElxLURfVTlmZXNoRm9ITzdsM05ZSlFPRGdCT1ZZSDV3eEF2N1duZnRoZklWRkVxckpkM2VFTS10ZzRaalXSAZgBQVVfeXFMTzEwenVuYWRtNTNyeFRmem1XazhyNHFVYTdjaXpLakZ2b2ZGX2x0eWtnMTJGZFplS2ZmbjMtV0xMandwLXJ1enpPOVlhVi1xU3ZmS3lIVjN3bnZRUEVFSFk4WlF1QjNUQ2l1bEs4TGxxT2o2c0JDekJoaUhPTnp4ZXRTX2hRU0ViMGRBcUNLNVZnZVZleUFTNzg?oc=5",
       "date": "2026-12-08T06:05:42.626921+00:00"
@@ -280,6 +260,26 @@
     {
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tb095OTdVc1BUZkV6eVBVcjZUOUpyd09DZTJwdzhnTnZwdDFibVRHUk1mVUl1bEJ0QUppeWlTUnp6bzZ3Y1A1R2I4dzNpRXQyX2ticS16S3FLQ2FRWGJfSVppbjlnWDlvMWI4enRpekE5cl81Y2ZqMA?oc=5",
       "date": "2026-12-20T21:25:11.849857+00:00"
+    },
+    {
+      "url": "https://openai.com/index/voyager",
+      "date": "2026-12-22T00:22:21.482911+00:00"
+    },
+    {
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "date": "2026-12-22T00:22:21.482911+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFdmMFVHNWlFVFF3eG5PdnU4RDd5WHpkWlNOMjRYTmZWb1NGTlc0aU9pa3RfSkxXMGQzNWgzWGNxWF9vektxZzJreUphak54b2hzR3ZhbHF3WEp6eTJoNDZlOW4yZ0Ytd0NuV3dNSW9mN29FS2NrejNZV3dpZzRiRlk4RU9NYmJfV2IydkFGV3puMndIeGZoTHBXSGpyc3FFcEF2cA",
+      "date": "2026-12-22T00:22:21.482911+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQclZBeGs3MHlLLWpXT3FBNHZMUHJVZnp6ZHRFelM1NXQwdDJMMVBGeXFZMFc4QUROa20yM3kxeFB1YVZYT1d3Tm9mWEtCUEVweVVSV08xd0swX01hSGlaSDE2WC1SbEo0M1RMOVJQR3NMaVZ3NmFPYnNxQlJ3WjRjeDhLZGw2WWdlZHZLd2tNcGczUkNQY2I4b21aMkhJalNhR1FsX0Q0cVZaRmdyN2dudUFZZjEwd1M0ZUdQaW5ERDBpbzJ2bWJWNW05NVRVXzJLYXh3T1N0eklhUGF2LWI5YURtcU05eWtDRldBcnBRblZ1X2MzRmZvbHFjbzRPODJBOFR4YU5ESUxKaHAyYnZrSWxzc2dpTFJMaGlpMnotRFAwaWo1OHh5dUExUEFWV3NOS3BURnFKMUcyM2pKS1lKLTc5UGJ5dVJNZko4NHAzaVVJOXRtUVJBclZxNldtcjIzZjBFbVNMaVZZb2tW",
+      "date": "2026-12-22T00:22:21.482911+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbTFVekNoUWx5REw0bjhTOWRFZDYwbm1kb2pJaHRRZWxUQlpiR1BSTWdnb3RRSmEtdXhYMVJnN21URjBGRkk5a2QzNHR0UnBkRHdNZlVrZFhVYXNXM1IyRUtWTC0zMGJPZnN2Uk1FVnU2TFpXU1UzTXUtV0I1S1pyUnF6UFpsYzhlUTJ0ZHJxdmZXd0R4VjJEQlhzV0ZzQmZxLXUwX1NjdWN2YnpRR3ByRzV3ZmU0SnNvc0FkN3Aydw",
+      "date": "2026-12-22T00:22:21.482911+00:00"
     }
   ],
   "word_history": [
@@ -428,6 +428,7 @@
     "Inference-Time Scaling（推論時スケーリング）",
     "Speculative Decoding（推論時予測復号）",
     "Adversarial Robustness（敵対的ロバストネス）",
-    "Quantization（量子化）"
+    "Quantization（量子化）",
+    "Mixture of Experts (MoE / 専門家混合)"
   ]
 }
