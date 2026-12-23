@@ -1,26 +1,6 @@
 {
-  "category_index": 2,
+  "category_index": 3,
   "seen_urls": [
-    {
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "date": "2026-12-09T03:34:14.732160+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVEN1aXpjazd3Tl9mRFBXZnlPZDFnTXRwQndZQlNDSlNiM1NjNHJOcS0xUkFDVS1jMzFta3Vuc2VVZlVTbTdpY3djV1pKd081cGxvMzVxeUpPYlR0d1IxNDRsUEdQMUluYUtTQk5lbWNHX3BISk0xWjI0Y0FscFR1d2QxcC0xejc0QnFVMFNVakpyQVgzdl81VmZrT0ZkSU9aeDBKOXpxeWxKVGdjSm0zTzZPRWVMSk1CckppbTdJcFR1WDRDSEpNT2RIVFlLUDlMaGhaV1NwTVdMLVBTSF9nbk8tck9OZ0JsaUR0WXJzdGgzRHN0OVNyblhTUzFXTW9rdjRLN0FWamNldF9XR2lfcGhKWS14WVVlYXRNUXBoTkFwSENSeW96SWhSdFEtU0FlMXVqT2FRY3F1OHo4YW1DYlJLaVg4dWllc1BNeVZ3WFByTU5vV01kSzVCOUNITGg3VHl6MWxMV0lCajJSdzhGVUNrZEVKcGc",
-      "date": "2026-12-09T03:34:14.732160+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWnA1SXdyZlBITEs3WXZvTy1reUp0SDYxUThVd3h6TzhJYmxkd0NUa01QWklMWVliRXBqdDc3QWVqT09tY2t1ZGhsQmw0QVFyWjJYSnNwRmFZRjNKbDlQWVMxNEVRM2U4SmxGTEJUTkFnSHNjZWRza2xqb3lzcFpTM0JFR3JrcmVs",
-      "date": "2026-12-09T03:34:14.732160+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOHJ5V3AyUUNZbHlYV3NyT3k0OERZLXdvZlkzLVBIQTZnRS1UYUZMWVZhM0Z0N2JBY0V3VTd4UGdfR1NMaVFUamNXMThzaktodFAxaklZY0lqZWFqclJ3WkN2WDZrdnl4OVJOTXVzX3RFQXZCelJsaFk0NjliLVZuZ3g2bWRHZnctNDBENzE3QXQzUQ",
-      "date": "2026-12-09T03:34:14.732160+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMU9CQUZFLWYwalJROThQY3hzVkNRdGptYzFueEQxYkZsSG1Xd2lJM0FhWE15cDVaY0Z6RXI5U2I5aEd0M0QwcldfNEhzNzR5VFJwTGI5UXFEbkdWMXFRRDdMWmFXY0xJZk9KWjZCZnZOWG9iTHBxWHl3c1h6SkhlNzR2eHV5RURV0gGOAUFVX3lxTE5uel8ycV9aRlFwQnpJYkVId3ljWUdvZFJzVjNDS2FMb0tHR0dSci1uQUUyLXdpaTc5Qmk4RkxvRFFTNEFwbTZkWXpVSVlzdEtRbzdSNXlEeUZyVFFFS2xTZ3htUzBncndiM3lvNEN1ZW5ZdGhJRzhYdEh0MS1Pc0xlODJ2cUJfSmJ2bE1ZSHc",
-      "date": "2026-12-09T03:34:14.732160+00:00"
-    },
     {
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "date": "2026-12-10T07:31:11.587856+00:00"
@@ -280,6 +260,26 @@
     {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekJJWk9pWXdHNF9TUWt6Qi14QWZoWm1VYVY0UEpFMm5Bd3A4Zl80QzFkdjV3LXNZcGU2VWExUlhhR1lmLWwyVkpSLUx0LUZ1QnVEYjFZM1RjaU1GYUlnbFY2d0tqLXJaLXByTXJ0Q2g1d3dlVVVUbHZhTVpUT2RmamtGSjd0NU5QOWNoU21IVFA5SDVINTFOM1BEOG0tT3dSeWFBS1UwZGpIcW5tZkdRN3RmVmJwTEd1TE85czFGVlBjTXZzYTI0",
       "date": "2026-12-22T22:55:35.917851+00:00"
+    },
+    {
+      "url": "https://openai.com/index/animating-worlds",
+      "date": "2026-12-23T22:47:48.351076+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUVhpdGhqdmM2Q1EwaEcza2gxRTZMRVc2M3RXeFhxbmR5anBkdXF1VVZvT0pmR1k1MEt4TjQ4TjM3TDB1eU9JN1ppOFVnekpSenVYMnRLNFR0RW9iUklpRW8zR1hzSXBOVlp4bWZyWV9uQjZhbGFYbFJadEdqSmZMUkloVWViX2hyQ21ob0ZPdjRtdjN6Nmxv",
+      "date": "2026-12-23T22:47:48.351076+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ3RBTURSWWVEOGVkTHltTHJDaEw2V21kQmRIaXFobWxfRjJLcGdxYmZFN21uSHFBaXp0dm1OQkt0YXI0U25jZFhJaURBRFZHTEVsNmhVZV95eU9XZ05YVkZTTmp2T2I3bV81eURpR2RVTHhPdXJaVndYTmZKby03M1JfMUZ2d3U5dUhJNHZadWhQd3liMk5ycTRUSGVEcUhld3VWdE9JLVhUV0R2bTRXQnliTEZ2WS0tRHpQTHBPVUfSAcYBQVVfeXFMUGlNdjlMWklrVHBqV1J6cE1BNXF6Q2FMbTJWc29QVDhwa2pYZkUxck01U0dNVnRrUjFlbjlYeGV1ckxlbnRwNGlrdGw5cEhyVXR4YjJWd2VKcVRUUUFua25iTlotWXEyUkdFcktmVUlKWlU2dHlUV2l4OFNaX21VbXl5T081WG9aU1RaUmxlVkdSbXRxT2x3WGZRbGpJYzAzOTVYc1kwcy02VGk3SlV3V2pnRDBVT29iVWFqTENZTm9rTjl0VDlB",
+      "date": "2026-12-23T22:47:48.351076+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU3AyWE5xWXdWdjR4b1NZSUhXNGtjVjFFUExTNkFUYkxHUHBsZzk5TktFN2p5dUdHdlVrczFPRGFGZ25OSkhhMmkzZm9IQ1lzRGp2b21KdlA4em1tdThOWWxZWmFhaURxYTFjcG1BY2V0a0JNV0lmaEVWWnhRMUhwR2F1cU44cWZHdFl2LTN4SWNzU2c2UWJWcg",
+      "date": "2026-12-23T22:47:48.351076+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTUtiM3JobDZ6WUhzOTA0OXF0NHFYRkgzNEg2d19pWTlZR1hSR2xhSzU1VVplUEtoWHVlX1lzYXY3VmstUjlYV0MyNjc0ejNwR1NKTjdMemNXdFV0LVo0NVJZdjV6RUNnZHY4MGRRTWNXVHlPWkt1MTNpbHFOczlFSlFZRThLTVZiMXN2bjMyZHpPV2Vxd2JiQkdaVkxkbEFFSGo1eEh2TEtGVGR4VmZFZHN1STVaZ08yQzlRY2lR",
+      "date": "2026-12-23T22:47:48.351076+00:00"
     }
   ],
   "word_history": [
@@ -430,6 +430,7 @@
     "Adversarial Robustness（敵対的ロバストネス）",
     "Quantization（量子化）",
     "Mixture of Experts (MoE / 専門家混合)",
-    "Data Filtering / データフィルタリング"
+    "Data Filtering / データフィルタリング",
+    "Benchmark Saturation（ベンチマーク飽和）"
   ]
 }
