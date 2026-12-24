@@ -1,26 +1,6 @@
 {
-  "category_index": 3,
+  "category_index": 4,
   "seen_urls": [
-    {
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "date": "2026-12-10T07:31:11.587856+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNktxUFgxRmZaVFprdklldXNXYlRRNl85V256WVVtY2Y3MmtKQlNoOU5jdEM0eUNJbkJnaWRIeGR0WE9RTlZvWVUtR1JYMUZTZFBONFl5RnVXTExrR0VvRnlKQ3R5aW1IRHIwM0JEVlZnb1NBZm0xSHdiRmhCTWpJTDhnSdIBgwFBVV95cUxPNktxUFgxRmZaVFprdklldXNXYlRRNl85V256WVVtY2Y3MmtKQlNoOU5jdEM0eUNJbkJnaWRIeGR0WE9RTlZvWVUtR1JYMUZTZFBONFl5RnVXTExrR0VvRnlKQ3R5aW1IRHIwM0JEVlZnb1NBZm0xSHdiRmhCTWpJTDhnSQ",
-      "date": "2026-12-10T07:31:11.587856+00:00"
-    },
-    {
-      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "date": "2026-12-10T07:31:11.587856+00:00"
-    },
-    {
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "date": "2026-12-10T07:31:11.587856+00:00"
-    },
-    {
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "date": "2026-12-10T07:31:11.587856+00:00"
-    },
     {
       "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
       "date": "2026-12-11T09:06:12.447362+00:00"
@@ -280,6 +260,26 @@
     {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTUtiM3JobDZ6WUhzOTA0OXF0NHFYRkgzNEg2d19pWTlZR1hSR2xhSzU1VVplUEtoWHVlX1lzYXY3VmstUjlYV0MyNjc0ejNwR1NKTjdMemNXdFV0LVo0NVJZdjV6RUNnZHY4MGRRTWNXVHlPWkt1MTNpbHFOczlFSlFZRThLTVZiMXN2bjMyZHpPV2Vxd2JiQkdaVkxkbEFFSGo1eEh2TEtGVGR4VmZFZHN1STVaZ08yQzlRY2lR",
       "date": "2026-12-23T22:47:48.351076+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbExJWkVuOE1nTENaSkVoTTdJYlBaWmFGWm9Fb2duLURpRFBXVUtTLW1KcFRVb2I1TThQVUhnMUNCY2Y0dGs1cXk2NU82VE5rT3pvOUF0bUs3QVA0b0dvVnd1bGhEWFcxN0YtSjRCZWJKcUl3RW1CeWV2UXhxWWViYmlWLUQ3RWo2OGNyRzFMRERWRGZuQ1dCTkpnbFVrRE01M3V3RUNYSF80YzdqSUZQS1N5ZG4",
+      "date": "2026-12-24T22:43:20.866561+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoZnNBLUpJNWEwQ0tNWVlDdE5GMWlYNEhuWWlvMWVnNmdLOVIzT1k1QncyRnlicENTVUE3dmlLVFlKbDhkU1JPZHJRMFpuNEZ3bEcyWVM2MW1EQ210ajZkendYZWc",
+      "date": "2026-12-24T22:43:20.866561+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ3YyLU50QmwyZjdPT0FnRGRQVlVxMzlPeXFsNHpHdllMN3B3ajZqbFNnQnlBd2I3TWRLYmVJRVJYQk9ZTzZVT240N1VuLTE0bkF0TnlXNDc2eXZtaUVsbDEwcTFwSlBmRHA4X3ZpOXNScWV5TlQ0NFVHZ3NsTFdVMU9uRQ",
+      "date": "2026-12-24T22:43:20.866561+00:00"
+    },
+    {
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "date": "2026-12-24T22:43:20.866561+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZXzZudnBmYVRWWFF0YU5DZDlhM1owMC1xM3plSU11UmVKaWN2NjhZYXZsdTJrc05reHRtTEhEcnpCNDJhbHlkYWRfWndmV0tOTl9sNjBHdkdUQ1IwUUlhRWR6SFR6WjFEbEZFS0hveHZQM3hSTVE",
+      "date": "2026-12-24T22:43:20.866561+00:00"
     }
   ],
   "word_history": [
@@ -431,6 +431,7 @@
     "Quantization（量子化）",
     "Mixture of Experts (MoE / 専門家混合)",
     "Data Filtering / データフィルタリング",
-    "Benchmark Saturation（ベンチマーク飽和）"
+    "Benchmark Saturation（ベンチマーク飽和）",
+    "Batch Size（バッチサイズ）"
   ]
 }
