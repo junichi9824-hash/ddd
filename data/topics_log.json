@@ -1,26 +1,6 @@
 {
-  "category_index": 4,
+  "category_index": 5,
   "seen_urls": [
-    {
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "date": "2026-12-11T09:06:12.447362+00:00"
-    },
-    {
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "date": "2026-12-11T09:06:12.447362+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.15631",
-      "date": "2026-12-11T09:06:12.447362+00:00"
-    },
-    {
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "date": "2026-12-11T09:06:12.447362+00:00"
-    },
-    {
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "date": "2026-12-11T09:06:12.447362+00:00"
-    },
     {
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "date": "2026-12-12T09:21:12.809582+00:00"
@@ -280,6 +260,26 @@
     {
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZXzZudnBmYVRWWFF0YU5DZDlhM1owMC1xM3plSU11UmVKaWN2NjhZYXZsdTJrc05reHRtTEhEcnpCNDJhbHlkYWRfWndmV0tOTl9sNjBHdkdUQ1IwUUlhRWR6SFR6WjFEbEZFS0hveHZQM3hSTVE",
       "date": "2026-12-24T22:43:20.866561+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37768",
+      "date": "2026-12-25T22:43:05.281297+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37838",
+      "date": "2026-12-25T22:43:05.281297+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.38231",
+      "date": "2026-12-25T22:43:05.281297+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oTG1pUW11WlptS3dQSVY5emplVXpoVUtRdGt5YVBRUlBpT3FXd3p4N2VwMm5Eblo0c3BnbEVFdWRZalNsTGZsRWpVYWNXTl9SNklJOGRiM29yYVZWSndfLUlxLVBqZ1daMG80cEc3V2NwN2hRMmc",
+      "date": "2026-12-25T22:43:05.281297+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOTByVTNGQlBMZGtpVGY4LUhYcDMwS2dzc2dDSFZ6SjlwY3dzWTA1Y0o0MUltT09KdHRnZ1Jjem9jSXZ5bVB5aVVIWjZZRmZBbmpZV0pvc0NKZ1FrRTc4ejhqWXgwaEpiWERfUXZPd2I5UHd5UDlna3ZkU1VmcHFLb19UUERKOFY4Z2FuSmJxQ1EyTzJ6QnMtVXFiSGFHZDNhakpHamYtYUZwZXVWYkszcA",
+      "date": "2026-12-25T22:43:05.281297+00:00"
     }
   ],
   "word_history": [
@@ -432,6 +432,7 @@
     "Mixture of Experts (MoE / 専門家混合)",
     "Data Filtering / データフィルタリング",
     "Benchmark Saturation（ベンチマーク飽和）",
-    "Batch Size（バッチサイズ）"
+    "Batch Size（バッチサイズ）",
+    "Agent Scaffolding（エージェント・スキャフォルディング）"
   ]
 }
