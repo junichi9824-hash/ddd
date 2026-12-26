@@ -1,26 +1,6 @@
 {
-  "category_index": 5,
+  "category_index": 6,
   "seen_urls": [
-    {
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "date": "2026-12-12T09:21:12.809582+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5",
-      "date": "2026-12-12T09:21:12.809582+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYaG9ZamVaU1RpWDJJMHlEZnpIdW9wdGpNT19seUh3Sl8tc0tOUXY0cUxwNW1oRXAwdU1NNmxVRmtGRW9hbWVNR0tDdEkwOTYtcG1KTEdXQXFMNGp3VnpSOTRob29XUzlFUmpMSVlFVnZuUQ?oc=5",
-      "date": "2026-12-12T09:21:12.809582+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEF2aVNjQ3NDa0hTdTFUOURhVnAzd18zYlBtUE5jUTNYTnRZcTVueEE2T3pQbXNZUUV2bEFYZXNSUGxvTnBGcDFPNXpnbldsOWg0ZE9CVTlPZEtkaHRCU25mVWRpSDdGdzVNaWpHMHFMa29FTzRFOUFpRUVBVVBqTXpldFJEcnE5cFhj?oc=5",
-      "date": "2026-12-12T09:21:12.809582+00:00"
-    },
-    {
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "date": "2026-12-12T09:21:12.809582+00:00"
-    },
     {
       "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
       "date": "2026-12-13T07:28:19.625437+00:00"
@@ -280,6 +260,26 @@
     {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOTByVTNGQlBMZGtpVGY4LUhYcDMwS2dzc2dDSFZ6SjlwY3dzWTA1Y0o0MUltT09KdHRnZ1Jjem9jSXZ5bVB5aVVIWjZZRmZBbmpZV0pvc0NKZ1FrRTc4ejhqWXgwaEpiWERfUXZPd2I5UHd5UDlna3ZkU1VmcHFLb19UUERKOFY4Z2FuSmJxQ1EyTzJ6QnMtVXFiSGFHZDNhakpHamYtYUZwZXVWYkszcA",
       "date": "2026-12-25T22:43:05.281297+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.39779",
+      "date": "2026-12-26T21:38:42.293265+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVpQZ0QzazdrX1ZvRlA5YXFFc3pBNjdsRHlvaWNSb0NBU3VYT2RKaHpyMlE2dHkxTDRRWmpDTkFLQjFPVGhUSloxbHhaT0F1bm8yZ2RpYVdTeWdHMlR1Rk1EN003dEZLLTlOZkZLRGh5ZjZHSXU0RDZPbWtzUENHMnFBX1YxUkd6TGJJSDZIeFhDLTNBeFhVOWRNTXA5Y0Q3Q215UThTQ1NjbEtELV9iVTBIUkdabW9mN0U1Z25vSQ?oc=5",
+      "date": "2026-12-26T21:38:42.293265+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.39943",
+      "date": "2026-12-26T21:38:42.293265+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.40183",
+      "date": "2026-12-26T21:38:42.293265+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45YTBuQV9zUC00VEhSTHRYazVBOW55Ml9Odzk0TEhnWHVuYXJrb1ljTVNfbjJmMGg0Y1ZWeU5QRjNYOFFLWXM2UUJSYkhKeUgxX2huczA2YzJBbmhMZlk1T1RpVm9vMTZqVEw2ak51NA?oc=5",
+      "date": "2026-12-26T21:38:42.293265+00:00"
     }
   ],
   "word_history": [
@@ -433,6 +433,7 @@
     "Data Filtering / データフィルタリング",
     "Benchmark Saturation（ベンチマーク飽和）",
     "Batch Size（バッチサイズ）",
-    "Agent Scaffolding（エージェント・スキャフォルディング）"
+    "Agent Scaffolding（エージェント・スキャフォルディング）",
+    "Sycophancy（おべっか傾向）"
   ]
 }
