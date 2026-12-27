@@ -1,26 +1,6 @@
 {
-  "category_index": 6,
+  "category_index": 0,
   "seen_urls": [
-    {
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-      "date": "2026-12-13T07:28:19.625437+00:00"
-    },
-    {
-      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-      "date": "2026-12-13T07:28:19.625437+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSnpYMFgycUNaNTZDd0I4VHc5cTdSUVhWdUlfeHctdG9ZOGtQVXh0Y3k0VlFrdEFfdnBHbURiLXdxdHVhZmVtcEFDdkpTWm9keVFxQWpuRGRPUWxSRXhBQnYtWmo3WHJQcFBjbkY5MnlrcldEZTNkV3FLMkxsSnd4ZnpFQnFuQ1dyNEd3Q202RHZTV2I2VWdv",
-      "date": "2026-12-13T07:28:19.625437+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc3plYm5IYlkyZG5jT2x0NXgxc0J3aUJzem1tTkhJbXlxQ2RzN3NMWHhaOGpTNmlKWHVOeUlKc0F3U09ld1BEeTBzZmdMN1lOY3dDZnhMNDg2ckRDcHRxRmdjMXJfTHVEWjFQLV91OGNRWlp4UmxLRWExNE12akdVOUZVajRaSm92bDlDSw",
-      "date": "2026-12-13T07:28:19.625437+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU1IxSndiNFk3ZTNFSEA1UmtIT05JeWl4Y1NGelBUbUdSNTkxNG8wZ09tWk5WNlUxRkltd094dWRXTEJDdUNLSDJJT2cxekJSRXR2YmFyS2paTzJHS2dKNGprNlRFOUJzdlpjanhXTjNndVhOUk03WXJ3UERlbEt3YXdiSFJjUFhYOEhpZ05PNnZtWmxGU1hRbDJBb0pzOG1LSk5ISFFGUklZZmZXV0paaXdoY3ljN1RzX0k1OEJKZUpmVlJ4ekJIV1JqSHVydEFYQVlISVN3",
-      "date": "2026-12-13T07:28:19.625437+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wOC0yckJWeXVvTzl4bjU0TDhsRUpKcHVMb0JPdk0yVS1NVE5nb3VxYmZsN2cxZlcyWDEwWC1YRldHOXNsMDg4TFh6cDVRUFpneU9zTGd0cmQwZUVHNmFFNWxqVHJRWFJOTGkyUmtOdVp0WmhxR0E",
       "date": "2026-12-14T07:40:06.610346+00:00"
@@ -280,6 +260,26 @@
     {
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45YTBuQV9zUC00VEhSTHRYazVBOW55Ml9Odzk0TEhnWHVuYXJrb1ljTVNfbjJmMGg0Y1ZWeU5QRjNYOFFLWXM2UUJSYkhKeUgxX2huczA2YzJBbmhMZlk1T1RpVm9vMTZqVEw2ak51NA?oc=5",
       "date": "2026-12-26T21:38:42.293265+00:00"
+    },
+    {
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "date": "2026-12-27T22:03:51.942192+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHNXk1QTJpampZcWJDSHZnS204a0l5YjRTa3FUc2p4cl8zbmVvUkx2WnltWFZRcGYwRzgtTEw1clNKaWZiMmJkNURNejh0eUdiZmZHWFBDQmhVcnhkcGZtVmIzQ2E1RzItNi1JVzE3Z2dFSU1veGVhemRhRnZkb2trM0EzRmlsLUY3UTgxaVgtY094a2ZuZGR3eFhKV3Boc1pFcmVndWV4cGNERXAwdURFQnV5b0ZLRllpXw?oc=5",
+      "date": "2026-12-27T22:03:51.942192+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDk5bnFVZ1VMcU9BVU1QaVE3Zy1PRF8wdUY1UTRLRk9IZXJnVHJqWGlzSnIydWlGdnl5VWpVUkRmTm8ybmEzUjNwVTExMkRPaFRncWppNnE2MFIzTkI0NnltR3BsQnBOLXJrX19nQ3VJU0JaNFZnUC1FYjVyOHBBZkdxRnZUNUw4bXVPVEE0d013ZjVTNUpFaS1lampLb2xwdkE?oc=5",
+      "date": "2026-12-27T22:03:51.942192+00:00"
+    },
+    {
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "date": "2026-12-27T22:03:51.942192+00:00"
+    },
+    {
+      "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "date": "2026-12-27T22:03:51.942192+00:00"
     }
   ],
   "word_history": [
@@ -434,6 +434,7 @@
     "Benchmark Saturation（ベンチマーク飽和）",
     "Batch Size（バッチサイズ）",
     "Agent Scaffolding（エージェント・スキャフォルディング）",
-    "Sycophancy（おべっか傾向）"
+    "Sycophancy（おべっか傾向）",
+    "Inference Cost Optimization（推論コスト最適化）"
   ]
 }
