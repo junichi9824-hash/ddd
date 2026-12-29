@@ -1,26 +1,6 @@
 {
-  "category_index": 0,
+  "category_index": 1,
   "seen_urls": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wOC0yckJWeXVvTzl4bjU0TDhsRUpKcHVMb0JPdk0yVS1NVE5nb3VxYmZsN2cxZlcyWDEwWC1YRldHOXNsMDg4TFh6cDVRUFpneU9zTGd0cmQwZUVHNmFFNWxqVHJRWFJOTGkyUmtOdVp0WmhxR0E",
-      "date": "2026-12-14T07:40:06.610346+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.17405",
-      "date": "2026-12-14T07:40:06.610346+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.17398",
-      "date": "2026-12-14T07:40:06.610346+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.17422",
-      "date": "2026-12-14T07:40:06.610346+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.17463",
-      "date": "2026-12-14T07:40:06.610346+00:00"
-    },
     {
       "url": "https://openai.com/index/meet-skydive",
       "date": "2026-12-15T13:50:02.834614+00:00"
@@ -280,6 +260,26 @@
     {
       "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
       "date": "2026-12-27T22:03:51.942192+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRWNTTGtNZUxaTWE1c1A2SWdQVklULXk4UVE5S3hFd28tZkcwVkNkUFRFclpIM0dtUV9kYmg4bldnRlJ3aG9zcmkyZHVsdmxYTXlkdmxRTUxQakFBZXVPN3JSaEt6aHpPUnlQWElULVJCT081V3BoMndCSWNPVklWbFhfSjZmcWhSWURaOE5XNkxVU1JlUGtfbTZ5T2UtSjhJdmMtQVU4RExsckkxWVVmTg",
+      "date": "2026-12-29T01:44:28.962450+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU3c2ZlFuVHBMc2JqREhSdUU3ZWVhMjZ1alpIN1gtZmMwRFdSWF84TjJ0b0xuekJndmFjenAwZUJJM1otSFI0aV90cjVrRmlBM0djczl2aVVheXpSYktOQ2w3WV85bFFBT3VfdVVuZ3B5VFRlbkp5ZGZuMjhicHc1VnZsWWxfZ0lRa2NUeFNyVjBlWWZ5SUxUVGlmNFhlVjNhNk40MHhVT2V3WXg0QW1J",
+      "date": "2026-12-29T01:44:28.962450+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2aTZjTlg1WXFIOFh3S1RZVXNkcDM0bV83UEtFLXBZZ1Y5R25SMmhKWWM0Rm1zNU1ycGFVd3hWZ2pJMWlNbUNyeDZaQ0xnRUZEeU15cDVCVG9WakIzd2Q0My1PaXVsSDRiOEU3d2RCampoak81YWc",
+      "date": "2026-12-29T01:44:28.962450+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUxPNnI0MFBTX09SR2xoT2xmc3Jjakl4dGZ5X0RnSThwTU9Xa05nVURSR01aSVRobWUwYlRPSzdHRDlhMnRaeU9pdnVwXzhHMzJkYng2R1MxckwxVnVFYjhBY1dndDUwVWVaNlRYRTd6UjZKWTZSNjlXSUpUQm9PbXM5NVN5WXNJZkl4MUF2Q0FqTU92OUpicjBLd2JmX0pGMEdJalpVMFRJVkpSb0ozY0tucDhlbFJZV2pMdDhn",
+      "date": "2026-12-29T01:44:28.962450+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0WVdVYXRyUFpIUlZfN0VXcjkxWW9UM0dtdDlaQVNjS2ZrN1VPZWVod1ZWSkRSS3hnSV9ZTlFwNEhZdDRSRDBkQ2hNT1RFMV9Ld3d6WEFoWUtsQUR2RHVfT2lrV2hENEhHZ0kyVHI5dFRfUmVQZkE",
+      "date": "2026-12-29T01:44:28.962450+00:00"
     }
   ],
   "word_history": [
@@ -435,6 +435,7 @@
     "Batch Size（バッチサイズ）",
     "Agent Scaffolding（エージェント・スキャフォルディング）",
     "Sycophancy（おべっか傾向）",
-    "Inference Cost Optimization（推論コスト最適化）"
+    "Inference Cost Optimization（推論コスト最適化）",
+    "Chain-of-Thought (CoT / 思考の鎖)"
   ]
 }
