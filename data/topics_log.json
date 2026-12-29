@@ -1,26 +1,6 @@
 {
-  "category_index": 1,
+  "category_index": 2,
   "seen_urls": [
-    {
-      "url": "https://openai.com/index/meet-skydive",
-      "date": "2026-12-15T13:50:02.834614+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOaExfdWFFQllYaWpnNFc2a2lKekZ1RVNULUlSRXVTSHUwRUlzS3ZDeGZjRjA5M1FsQ0pRZkJTcWFELUtTSVVkMHhGM2pTSmR6b21NbUhNcHl1UVotWUg2Y3RtcW1HcGtONzF0c2VuWVZNVGlhTlNoQl9TMENNYjZCMGJXMU5JcUdjNUNOZ0tqaWdPT3ZoY1phWEdJYy15MF9wcm5ZOGJaZldQb0RKS29mdG1pM25aSXBuNXhpcVpmVU0zTE1Vci1FdG5jRUE0WHVtSWgwdmEtRERYNzItQTZma0hMdDE4T0tkUVp3S3dEenNQX0g2NDBiYVBMNXVDTmhDUThjRmU3YWVyTW8tNVhCN3htNmhCamhJdUF1Vm5UMFROYnEtUWJQS01QVXBsaUxTTUszdktOTWpBaF9fS1I0aV9VZXpHR3l5NFBkWTMzbWxYWFQ1SEhuZEZ4VEN4VkVJSW5uNS1MWmJQMWFBTXc",
-      "date": "2026-12-15T13:50:02.834614+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.19200",
-      "date": "2026-12-15T13:50:02.834614+00:00"
-    },
-    {
-      "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
-      "date": "2026-12-15T13:50:02.834614+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.19275",
-      "date": "2026-12-15T13:50:02.834614+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNS0toanNBZnJ3WkdyRGNGdEFtcy1GUGVzaUUyVFhFVDBIZ0dyTnJDbFg1SUMzc1FxS3I2dWhmdW1mMXROZktROHBxQnJrVzJWTXJDendBeXRFMXBydDNVUEtkcnpzZnZ3TUpwdTZFVDdxaVU5dGViVXpxa3VwcnRONUVNSUJsYzJTZ1cwWi0tSWJacnJ1eG1Db3JMV3pNdGdKbmVRc1Nxall0TXBKajFlY2NpYlhoMV81c1lsX2g1U1g1VjVVcVA2cnJvRy1EM2ZaZ2E0LUFlT2w0ajFZWEVEemZNSFZfTzQ1d2p3WXpBdktWUjFBTFHSAfsBQVVfeXFMT1g5cXIwT19YaUV1Z3VxZ3ZaUU1nUzZRRGZkZG1ZRG93MU5TelA3RzRlbzlOVkFsUEo5amE4Uk1YMnRPVFdxWVRwTnZTaktJempBSVNDVjZhY2ZualpTY1lIQUsxZUNabjhkdkNJMWdfTFM5cDRyOUprcWpUTVgzcUVSbldaSDBfQ01rY1BGTTJBSXFGaVBPMDY5WjdmaDN3a09kMmZ2Y0VyY0t3TVE0TE5SOXpza25vc0xyNkxxeUFyM2stS2RQUVlUeUx6VEZLdnVfdTRtX0x6bmZfNUs4Yk5GRkRHa211Z1Nta0hTX0Q5NEh5aThhcER6a1U?oc=5",
       "date": "2026-12-16T08:27:54.120749+00:00"
@@ -280,6 +260,26 @@
     {
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0WVdVYXRyUFpIUlZfN0VXcjkxWW9UM0dtdDlaQVNjS2ZrN1VPZWVod1ZWSkRSS3hnSV9ZTlFwNEhZdDRSRDBkQ2hNT1RFMV9Ld3d6WEFoWUtsQUR2RHVfT2lrV2hENEhHZ0kyVHI5dFRfUmVQZkE",
       "date": "2026-12-29T01:44:28.962450+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdzhGbHdMdmU2WFR3LXFrcXJ6aW1pVHA2LVBYX1dyN05BaWdVejBFemhQdjhpcW1jRGdNdXBqaUhJenUtdTMzRlBvajBUR0dKNUgxLWQtM2dmRm9ibENySko0UUFqdnhoVWVibUl2aDVaS2Z0S2U3XzNEV0p5YWZjWVRiWmhRSUdkZ0llU1Nsam5KYTBDUnBjekpubW1SRlo5cUtRYXhEbDJlcmRWYUxoMEh1LVBoY2hNNE1mb0QyaWoxMnc5cjgxS0NpTG5DWEFuREsydzRKeGx2QTZEWHpBVkVGSGZNdEFsc2NiMk1VYmx5YXBsMkFF?oc=5",
+      "date": "2026-12-29T23:24:56.306729+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSXlSMExGbE9mbGNUcVREWXVGcnVIdVlmNTZVeEMtYjBiNnZTM3ZkN0JUVXZVdGltanFQNXI0emRCZGI3TG1CX2ZRZjl0Zk84MVkycUZVX05MMl9HWjVEMllNWWhDNzJ4bWZGbjlZNGNRRkQtUWhWR19Xa0R3WUJLaFcwSllXaEVYT3l3ek5qblhBaUh2MlJjZ05ua1l0QzAzblQ2OFVSTEs2OHF3TDJkQVNpaUtkeVQ3?oc=5",
+      "date": "2026-12-29T23:24:56.306729+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ1pYMXU1TXNTdTdFMkhObWlzRnFub01McUdOd2RlbTI4Z3lsV2dhZDVVWHpyWTZjam1VOVpKZzJJb1ZXWl9lMDE1T0E5TzUwUTZyak9Nd3dsaHRUZ3VOVnBWS0lzLUFRNkQ1VWtuVWJPb3JJWnVZUDRLdEhMRkIzN2M4Mmt4UkZmcVJXbEVmWDdLd3BITVFfaF9NVXJaSng3MWw1VWlYUzYxVmplQzk4TVpYanFFSUJsZHlNSTFJMG1Mb2w5cjh4NmNmNDJmUdIBzgFBVV95cUxNaXZvZVpTSGx1VWxVQTYyckROZ3pkQXVlb0trclFJb2lRSVBVVjRmT3hsck5qcnl6a0xBbmNmTkJ1R1JvbjZKcS1VX0Y3Z1JVekVKNUVyX01kX3huWldCLUVGNW1YNTNQaUtmdUhDZ0JwV2VOZWhxNWhQTHRrMHNoM3EyeTN6bGhTanFCVjZZOVlZRnBNeGRoU0xaRjFoRDkzNEdFWFFEWmhTTktqY0dvVW5ON2VYS0xBUC10aHlWbF9Cdmhr?oc=5",
+      "date": "2026-12-29T23:24:56.306729+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRXRNUHBMekRCTjRrWlBna3p4ZENOdGRkUnpqVmhHNnVvVUxGMmZCZjZGbTlGN0xvRmFnVjdDR2tVNTBsWFhhSzVUVVNXbHRKUjlMQXNaRHRHTDF6TVd6dVRhVV9acWthaG1vLXN0RHljSFJUMFNMVWlWdm5nUVVlYVBVWHdlcmRBeTRpYVJTS09zTXpkRWszaEtGTWMyRVA3VVVTMEp1aGM?oc=5",
+      "date": "2026-12-29T23:24:56.306729+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2JDMkd0ZExFc3ZfeUEtVWk1aEJ4cXpUUi03M3BzVFhQd1A4ck5wVkFtZ2RTVnR3MV9zT0FqX0tDNnlLblJQbXNuMTZjWWpwVGRVUjVuQ2RteXdYVnhoc2hoYUtLaS1YWG5wTjA3Z1dyNWNrZUpfMVJZOE50QkdoeTBTT1BiSEdqczRKaEZ3NjFCSzBPMWc?oc=5",
+      "date": "2026-12-29T23:24:56.306729+00:00"
     }
   ],
   "word_history": [
@@ -436,6 +436,7 @@
     "Agent Scaffolding（エージェント・スキャフォルディング）",
     "Sycophancy（おべっか傾向）",
     "Inference Cost Optimization（推論コスト最適化）",
-    "Chain-of-Thought (CoT / 思考の鎖)"
+    "Chain-of-Thought (CoT / 思考の鎖)",
+    "Fine-Tuning（ファインチューニング）"
   ]
 }
