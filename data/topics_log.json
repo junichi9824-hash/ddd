@@ -1,5 +1,5 @@
 {
-  "category_index": 4,
+  "category_index": 5,
   "seen_urls": [
     {
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1YzeUJXd01jOFVNd1F6SXRsSVJ2NHFVNVM0UHFTcUxfa2FSZzRyQWMzZDVjYjdCN0RORVdfcHg3ckF4aG1vMlNsd3ZzcjVkZGpxcWs5ZDMtSVhmLTBSQk9JTURCVHlpWGRMMG8xQmFFV0NuMXRuQ3Z1X2NwUzNLWktXUUlkQWpKdjJPakdJTERyOXNET0Vlc3lqZk9ZRWlqV19hX2xVbGw0bjUzT1hVbllxTHF3cTNKa0VqUVNWMWxDWlE5YllCY2VUSHFFT01WOVRjTEo2cmRmRldsWnJxVUFiN3ZTS0lCRDhjQ3paRzZtUdIB9wFBVV95cUxOamdDdDZkVFF0d0xWZlFCNXVrdmh0RzJWZlR4ZFFWaVpRV05fSE5xcHJwZXNqMF9PZVpOTFItcnNIaS1USWJLMDllVGJaMXowOFhxeGlxMHJkak55RENVRnRYT1pubHVITkJoZnlQTnJUYkVOYk8zeTBYSkpmaWMySlp2b09rZGgzenpnT3lVZmtLNFV3X3lhU3dFNFE0YkdkZGZJVVlXWGZwemtkVG9PRm9EQzB4M0F6Y1ZPSG1kNXFLdjVzaW1aNXdGUXZ1TW5xa0hXc2V3ZW9uRjNvakZzb1l5aFNPeWhkTG9hb0htekFJZUJqU2NR?oc=5",
@@ -260,6 +260,26 @@
     {
       "url": "https://river.ai/river-1-base",
       "date": "2026-12-31T23:25:07.732011+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdUtUcUVoSXFsbUx2bmo0NFc1cHl1Y2VxQ1QtaVZvVHMzUjF4MGZIVWxTd0tram1NWWY5Z1UycHNYeUY0bTQzT29IMXAxbUpsSVJfZnA5eEVXNmtkb3pxcUNzTDdvNFZhSzFERjhxbnRaVFhOZk1xQmVITEFoalVUYzhFM3JPcWFOTDFNVjFQLUhTdk1IN09kcDBMLXRWNGxjUkJrRjdPd2FhRHU1d1Z3Q3hHM1hra210MENxY2dXNm5VS1lOWU85cUx2YUVQTUFyMzdZNkdKREE5aFctS01jSmdGNmk1UdIB6wFBVV95cUxPMkR3NktNZVMzS3plazY5a3VhVWpRWkhoYjdwQXlBWjJXRVAwdGdaTDdjRkY1eHk5dnNTYV9KbC1oaHBvenJTZDlTQnJSYmEtZHJ4Z0dnSmRRS1IyRm5MeVp6N2NkRnNncklXTkJlcFBCNU5CV0k4WmlxbkZoRzNQMS1hamwwZFZvZW9HM0R5T2R6eVdiVUpMVWlSWlk2ZFJ2NFVkMTVScWxmanVCQm9WcS1WYmxHSVBOR0puajV5Vm5nV2RCOUl1cVhHQ2kxQnNTU3ZjdGt6OGNEN1FabV85WjdCODU1S2xKY3g4?oc=5",
+      "date": "2027-01-01T23:28:08.540101+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONndOd1ByYXpQcHJ3ODg5VlN0Rkl1NktRd3BPSlBoZG53U2xSTHFfeVhMN0JMWnp1SkZYZ21GMHV1WjF1YVgxZ0tDYkhGZEl4ZkdQVVV0UndOdUF4Vkh0aEhUUk5FSXNKUVdOcW5jRTVfcDNGRURGUmJDYWhxTS01Z2haNHQzWHljNG44R3p0bGRlRUU?oc=5",
+      "date": "2027-01-01T23:28:08.540101+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY1F2UTRBdXoyYWhaT0hKTV9WOHdBVkV1ZGJ1bEZPaFBCSjM0enliZFZpNVJUY3I5dk9yT1pzS3cxWXpoMENpYkE1QTV4SWJZOXppUVo4WWlEeGFuV3hoWnh1U0hMX0pIVFNoR2VxMkZUZjg0UEZuWDBnQkRHaXhNTl9YY1lGakg4SjhhRVRRUUdEQQ?oc=5",
+      "date": "2027-01-01T23:28:08.540101+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnNnaEM3X1ZNVVZ0eVFLQTJldnZsYzR3V2piTzJDbDNmSmxUU0FvNEtYaXdLeEdsWi1kVEdJMTE3b1VEdUpUQzN1cExiOFJ6cWhwdEMyVXRmTkZNOFk1N0psVmljVVg1VzdMVDNucUF6cmZTZm55NWRQUUROZHNNbXlkazNjTmlRVXgtOGlBVWU?oc=5",
+      "date": "2027-01-01T23:28:08.540101+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2WTRZbTB6bi1xdDRzUjlKVWMtdDZhNFNPR01hSEo4RkhWLVF5OVZUbGF2T0RnN0NjOGhSTmUydTNGejdKRHFMU3ExMGktYnVaWml0MldDc25VWGFjbU9LajFLYWdjZw?oc=5",
+      "date": "2027-01-01T23:28:08.540101+00:00"
     }
   ],
   "word_history": [
@@ -419,6 +439,7 @@
     "Chain-of-Thought (CoT / 思考の鎖)",
     "Fine-Tuning（ファインチューニング）",
     "Confidence Calibration（信頼度キャリブレーション）",
-    "Inference Optimization（推論最適化）"
+    "Inference Optimization（推論最適化）",
+    "Tool Use / ツール利用"
   ]
 }
